@@ -265,6 +265,11 @@
    "source": "Stifel / KBW",
    "why": "no class year listed; check eligibility"
   },
+  "icims:https://careers-stifel.icims.com:11873": {
+   "ok": true,
+   "source": "Stifel / KBW",
+   "why": "no class year listed; check eligibility"
+  },
   "oracle:eofe.fa.us2.oraclecloud.com:81235": {
    "ok": false,
    "source": "BNY",
@@ -484,11 +489,6 @@
    "ok": false,
    "source": "JPMorgan",
    "why": "for class of 2027/2028"
-  },
-  "oracle:jpmc.fa.oraclecloud.com:210792106": {
-   "ok": false,
-   "source": "JPMorgan",
-   "why": "summer 2027, no sign sophomores can apply"
   },
   "oracle:jpmc.fa.oraclecloud.com:210796061": {
    "ok": false,
@@ -1419,6 +1419,123 @@
    "title": "Y Analytics, Responsible Investing, Summer Research Assistant, Internship",
    "url": "https://job-boards.greenhouse.io/tpgcareers/jobs/8036208003"
   },
+  "gh:williamblair:5279333007": {
+   "closed": null,
+   "firm": "William Blair",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-01T03:02:27+00:00",
+   "location": "Atlanta, Georgia; Boston, Massachusetts; Charlotte, North Carolina; Chicago, Illinois, United States; Los Angeles, California; New York, New York; San Francisco, California",
+   "open": true,
+   "posted": "2026-11-30",
+   "priority": "low",
+   "source": "William Blair",
+   "title": "2028 Investment Banking Summer Analyst",
+   "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5279333007"
+  },
+  "gh:williamblair:5279425007": {
+   "closed": null,
+   "firm": "William Blair",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-01T03:02:27+00:00",
+   "location": "New York, New York",
+   "open": true,
+   "posted": "2026-11-30",
+   "priority": "low",
+   "source": "William Blair",
+   "title": "2028 Investment Banking Summer Analyst, Secondary Advisory",
+   "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5279425007"
+  },
+  "gh:williamblair:5279426007": {
+   "closed": null,
+   "firm": "William Blair",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-01T03:02:27+00:00",
+   "location": "New York, New York",
+   "open": true,
+   "posted": "2026-11-30",
+   "priority": "low",
+   "source": "William Blair",
+   "title": "2028 Investment Banking Summer Analyst, Financial Sponsors Group",
+   "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5279426007"
+  },
+  "gh:williamblair:5279427007": {
+   "closed": null,
+   "firm": "William Blair",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-01T03:02:27+00:00",
+   "location": "Chicago, Illinois, United States; New York, New York",
+   "open": true,
+   "posted": "2026-11-30",
+   "priority": "low",
+   "source": "William Blair",
+   "title": "2028 Investment Banking Summer Analyst, Life Sciences",
+   "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5279427007"
+  },
+  "gh:williamblair:5279428007": {
+   "closed": null,
+   "firm": "William Blair",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-01T03:02:27+00:00",
+   "location": "New York, New York",
+   "open": true,
+   "posted": "2026-11-30",
+   "priority": "low",
+   "source": "William Blair",
+   "title": "2028 Investment Banking Summer Analyst, Fund Placement",
+   "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5279428007"
+  },
+  "gh:williamblair:5280560007": {
+   "closed": null,
+   "firm": "William Blair",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-01T03:02:27+00:00",
+   "location": "Chicago, Illinois, United States",
+   "open": true,
+   "posted": "2026-11-30",
+   "priority": "high",
+   "source": "William Blair",
+   "title": "2028 Investment Banking Summer Analyst, Leveraged Finance",
+   "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5280560007"
+  },
+  "gh:williamblair:5280561007": {
+   "closed": null,
+   "firm": "William Blair",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-01T03:02:27+00:00",
+   "location": "Chicago, Illinois, United States",
+   "open": true,
+   "posted": "2026-11-30",
+   "priority": "low",
+   "source": "William Blair",
+   "title": "2028 Investment Banking Summer Analyst, Private Capital Markets",
+   "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5280561007"
+  },
+  "gh:williamblair:5280562007": {
+   "closed": null,
+   "firm": "William Blair",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-01T03:02:27+00:00",
+   "location": "Chicago, Illinois, United States; New York, New York",
+   "open": true,
+   "posted": "2026-11-30",
+   "priority": "low",
+   "source": "William Blair",
+   "title": "2028 Investment Banking Summer Analyst, Equity Capital Markets",
+   "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5280562007"
+  },
+  "gh:williamblair:5280570007": {
+   "closed": null,
+   "firm": "William Blair",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-01T03:02:27+00:00",
+   "location": "New York, New York; San Francisco, California",
+   "open": true,
+   "posted": "2026-11-30",
+   "priority": "low",
+   "source": "William Blair",
+   "title": "2028 Investment Banking Summer Analyst, Enterprise Value Debt Advisory",
+   "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5280570007"
+  },
   "icims:https://careers-stifel.icims.com:10095": {
    "closed": null,
    "firm": "Stifel / KBW",
@@ -1444,6 +1561,201 @@
    "source": "Stifel / KBW",
    "title": "1919 Internship – Investment Processes and Project Management",
    "url": "https://careers-stifel.icims.com/jobs/11576/1919-internship-%e2%80%93-investment-processes-and-project-management/job"
+  },
+  "icims:https://careers-stifel.icims.com:11609": {
+   "closed": null,
+   "firm": "Stifel / KBW",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-01T03:02:27+00:00",
+   "location": "",
+   "open": true,
+   "posted": "",
+   "priority": "low",
+   "source": "Stifel / KBW",
+   "title": "2028 Stifel Investment Banking Summer Analyst - New York",
+   "url": "https://careers-stifel.icims.com/jobs/11609/2028-stifel-investment-banking-summer-analyst---new-york/job"
+  },
+  "icims:https://careers-stifel.icims.com:11642": {
+   "closed": null,
+   "firm": "Stifel / KBW",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-01T03:02:27+00:00",
+   "location": "",
+   "open": true,
+   "posted": "",
+   "priority": "low",
+   "source": "Stifel / KBW",
+   "title": "2028 KBW Investment Banking Summer Analyst - New York",
+   "url": "https://careers-stifel.icims.com/jobs/11642/2028-kbw-investment-banking-summer-analyst---new-york/job"
+  },
+  "icims:https://careers-stifel.icims.com:11741": {
+   "closed": null,
+   "firm": "Stifel / KBW",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-01T03:02:27+00:00",
+   "location": "",
+   "open": true,
+   "posted": "",
+   "priority": "low",
+   "source": "Stifel / KBW",
+   "title": "2028 Stifel Capital Structure Advisory Summer Analyst - New York",
+   "url": "https://careers-stifel.icims.com/jobs/11741/2028-stifel-capital-structure-advisory-summer-analyst---new-york/job"
+  },
+  "icims:https://careers-stifel.icims.com:11742": {
+   "closed": null,
+   "firm": "Stifel / KBW",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-01T03:02:27+00:00",
+   "location": "",
+   "open": true,
+   "posted": "",
+   "priority": "low",
+   "source": "Stifel / KBW",
+   "title": "2028 Stifel Investment Banking Summer Analyst - Baltimore",
+   "url": "https://careers-stifel.icims.com/jobs/11742/2028-stifel-investment-banking-summer-analyst---baltimore/job"
+  },
+  "icims:https://careers-stifel.icims.com:11743": {
+   "closed": null,
+   "firm": "Stifel / KBW",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-01T03:02:27+00:00",
+   "location": "",
+   "open": true,
+   "posted": "",
+   "priority": "low",
+   "source": "Stifel / KBW",
+   "title": "2028 Stifel Investment Banking Summer Analyst - Boston",
+   "url": "https://careers-stifel.icims.com/jobs/11743/2028-stifel-investment-banking-summer-analyst---boston/job"
+  },
+  "icims:https://careers-stifel.icims.com:11744": {
+   "closed": null,
+   "firm": "Stifel / KBW",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-01T03:02:27+00:00",
+   "location": "",
+   "open": true,
+   "posted": "",
+   "priority": "low",
+   "source": "Stifel / KBW",
+   "title": "2028 Stifel Investment Banking Summer Analyst - Houston",
+   "url": "https://careers-stifel.icims.com/jobs/11744/2028-stifel-investment-banking-summer-analyst---houston/job"
+  },
+  "icims:https://careers-stifel.icims.com:11745": {
+   "closed": null,
+   "firm": "Stifel / KBW",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-01T03:02:27+00:00",
+   "location": "",
+   "open": true,
+   "posted": "",
+   "priority": "low",
+   "source": "Stifel / KBW",
+   "title": "2028 Stifel Investment Banking Summer Analyst - St. Louis",
+   "url": "https://careers-stifel.icims.com/jobs/11745/2028-stifel-investment-banking-summer-analyst---st.-louis/job"
+  },
+  "icims:https://careers-stifel.icims.com:11746": {
+   "closed": null,
+   "firm": "Stifel / KBW",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-01T03:02:27+00:00",
+   "location": "",
+   "open": true,
+   "posted": "",
+   "priority": "low",
+   "source": "Stifel / KBW",
+   "title": "2028 KBW Investment Banking Summer Analyst - Atlanta",
+   "url": "https://careers-stifel.icims.com/jobs/11746/2028-kbw-investment-banking-summer-analyst---atlanta/job"
+  },
+  "icims:https://careers-stifel.icims.com:11747": {
+   "closed": null,
+   "firm": "Stifel / KBW",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-01T03:02:27+00:00",
+   "location": "",
+   "open": true,
+   "posted": "",
+   "priority": "low",
+   "source": "Stifel / KBW",
+   "title": "2028 KBW Investment Banking Summer Analyst - Chicago",
+   "url": "https://careers-stifel.icims.com/jobs/11747/2028-kbw-investment-banking-summer-analyst---chicago/job"
+  },
+  "icims:https://careers-stifel.icims.com:11840": {
+   "closed": null,
+   "firm": "Stifel / KBW",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-01T03:02:27+00:00",
+   "location": "",
+   "open": true,
+   "posted": "",
+   "priority": "low",
+   "source": "Stifel / KBW",
+   "title": "2028 KBW Investment Banking Summer Analyst - Richmond",
+   "url": "https://careers-stifel.icims.com/jobs/11840/2028-kbw-investment-banking-summer-analyst---richmond/job"
+  },
+  "icims:https://careers-stifel.icims.com:11841": {
+   "closed": null,
+   "firm": "Stifel / KBW",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-01T03:02:27+00:00",
+   "location": "",
+   "open": true,
+   "posted": "",
+   "priority": "low",
+   "source": "Stifel / KBW",
+   "title": "2028 KBW Investment Banking Summer Analyst - San Francisco",
+   "url": "https://careers-stifel.icims.com/jobs/11841/2028-kbw-investment-banking-summer-analyst---san-francisco/job"
+  },
+  "icims:https://careers-stifel.icims.com:11842": {
+   "closed": null,
+   "firm": "Stifel / KBW",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-01T03:02:27+00:00",
+   "location": "",
+   "open": true,
+   "posted": "",
+   "priority": "low",
+   "source": "Stifel / KBW",
+   "title": "2028 KBW Investment Banking Summer Analyst - St. Louis",
+   "url": "https://careers-stifel.icims.com/jobs/11842/2028-kbw-investment-banking-summer-analyst---st.-louis/job"
+  },
+  "icims:https://careers-stifel.icims.com:11873": {
+   "closed": null,
+   "firm": "Stifel / KBW",
+   "fit": "no class year listed; check eligibility",
+   "found": "2026-12-01T03:02:27+00:00",
+   "location": "",
+   "open": true,
+   "posted": "",
+   "priority": "low",
+   "source": "Stifel / KBW",
+   "title": "1919 Internship - Marketing & Growth Team",
+   "url": "https://careers-stifel.icims.com/jobs/11873/1919-internship---marketing-%26-growth-team/job"
+  },
+  "icims:https://careers-stifel.icims.com:11906": {
+   "closed": null,
+   "firm": "Stifel / KBW",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-01T03:02:27+00:00",
+   "location": "",
+   "open": true,
+   "posted": "",
+   "priority": "low",
+   "source": "Stifel / KBW",
+   "title": "2028 Eaton Partners Private Capital Advisory Summer Analyst - New York",
+   "url": "https://careers-stifel.icims.com/jobs/11906/2028-eaton-partners-private-capital-advisory-summer-analyst---new-york/job"
+  },
+  "icims:https://careers-stifel.icims.com:11939": {
+   "closed": null,
+   "firm": "Stifel / KBW",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-01T03:02:27+00:00",
+   "location": "",
+   "open": true,
+   "posted": "",
+   "priority": "low",
+   "source": "Stifel / KBW",
+   "title": "2028 Eaton Partners Project Management/Execution Summer Analyst - Stamford",
+   "url": "https://careers-stifel.icims.com/jobs/11939/2028-eaton-partners-project-management-execution-summer-analyst---stamford/job"
   },
   "oracle:icbpjb.fa.ocs.oraclecloud.com:6612": {
    "closed": "2026-11-12T15:55:00+00:00",
@@ -2018,12 +2330,12 @@
    "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2035-2028-Investment-Banking-Summer-Analyst-Program-New-York-Capital-Structure-Solutions/en-GB"
   },
   "tal:Jefferies:2038": {
-   "closed": null,
+   "closed": "2026-12-01T03:02:27+00:00",
    "firm": "Jefferies",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-11-04T22:15:49+00:00",
    "location": "",
-   "open": true,
+   "open": false,
    "posted": "",
    "priority": "low",
    "source": "Jefferies",
@@ -2822,31 +3134,31 @@
   "AllianceBernstein": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "American Century": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Antares": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 42,
+   "failures": 43,
    "seeded": true
   },
   "Apollo": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Ares": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Artisan Partners": {
@@ -2870,7 +3182,7 @@
   "BMO": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "BNY": {
@@ -2894,13 +3206,13 @@
   "Bain Capital": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Baird": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Bank of America": {
@@ -2912,43 +3224,43 @@
   "Barclays": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Barings": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "BlackRock": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Blackstone": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 40,
+   "failures": 41,
    "seeded": true
   },
   "Blackstone (campus)": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Blue Owl": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 38,
+   "failures": 39,
    "seeded": true
   },
   "Brookfield": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 40,
+   "failures": 41,
    "seeded": true
   },
   "Canaccord Genuity": {
@@ -2960,25 +3272,25 @@
   "Capital Group": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Carlyle": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Cerberus": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Citi": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Citizens JMP": {
@@ -2996,13 +3308,13 @@
   "Deutsche Bank": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Dodge & Cox": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 42,
+   "failures": 43,
    "seeded": true
   },
   "Evercore": {
@@ -3014,19 +3326,19 @@
   "Fidelity": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "First Eagle": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 37,
+   "failures": 38,
    "seeded": true
   },
   "Fortress": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 38,
+   "failures": 39,
    "seeded": true
   },
   "Franklin Templeton": {
@@ -3044,7 +3356,7 @@
   "Guggenheim": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "H.C. Wainwright": {
@@ -3062,7 +3374,7 @@
   "Hamilton Lane": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 42,
+   "failures": 43,
    "seeded": true
   },
   "Harris / Oakmark": {
@@ -3074,7 +3386,7 @@
   "Invesco": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "JPMorgan": {
@@ -3122,19 +3434,19 @@
   "Mizuho": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 18,
+   "failures": 19,
    "seeded": true
   },
   "Morgan Stanley": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 4,
+   "failures": 5,
    "seeded": true
   },
   "Morningstar": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 18,
+   "failures": 19,
    "seeded": true
   },
   "Needham": {
@@ -3146,7 +3458,7 @@
   "Neuberger Berman": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Nomura": {
@@ -3158,19 +3470,19 @@
   "Northern Trust": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 18,
+   "failures": 19,
    "seeded": true
   },
   "Northland Capital Markets": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 36,
+   "failures": 37,
    "seeded": false
   },
   "Nuveen / TIAA": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "OHA (Oak Hill Advisors)": {
@@ -3182,7 +3494,7 @@
   "Oaktree": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 40,
+   "failures": 41,
    "seeded": true
   },
   "Oppenheimer": {
@@ -3194,19 +3506,19 @@
   "PGIM": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "PIMCO": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Piper Sandler": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 36,
+   "failures": 37,
    "seeded": false
   },
   "Point72": {
@@ -3218,13 +3530,13 @@
   "RBC": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Raymond James": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 18,
+   "failures": 19,
    "seeded": true
   },
   "Roth Capital": {
@@ -3242,13 +3554,13 @@
   "Sixth Street": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 38,
+   "failures": 39,
    "seeded": true
   },
   "State Street": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Stifel / KBW": {
@@ -3260,7 +3572,7 @@
   "T. Rowe Price": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 40,
+   "failures": 41,
    "seeded": true
   },
   "TCW": {
@@ -3272,7 +3584,7 @@
   "TD": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "TPG / Angelo Gordon": {
@@ -3284,31 +3596,31 @@
   "Truist": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 18,
+   "failures": 19,
    "seeded": true
   },
   "Vanguard": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Voya": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Wellington": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Wells Fargo": {
    "alerted": false,
-   "error": "",
-   "failures": 0,
+   "error": "HTTP 429: Workday is refusing requests from this server right now",
+   "failures": 1,
    "seeded": true
   },
   "William Blair": {
@@ -3325,8 +3637,8 @@
   }
  },
  "week": {
-  "high": 0,
-  "low": 0,
+  "high": 1,
+  "low": 23,
   "medium": 0
  }
 }
