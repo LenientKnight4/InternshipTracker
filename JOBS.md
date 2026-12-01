@@ -1,11 +1,12 @@
 # Internship tracker
 
-_Updated 2026-12-01 03:02 UTC · watching 85 sources · ⚠️ 49 failing: Morgan Stanley, Citi, Wells Fargo, Barclays, Deutsche Bank, State Street, Northern Trust, RBC, BMO, TD, Mizuho, Baird, Raymond James, Truist, Morningstar, Piper Sandler, Northland Capital Markets, BlackRock, Vanguard, Fidelity, Capital Group, T. Rowe Price, Wellington, PIMCO, Invesco, AllianceBernstein, Neuberger Berman, Nuveen / TIAA, American Century, Dodge & Cox, Blackstone, Blackstone (campus), Apollo, Carlyle, Bain Capital, Brookfield, Hamilton Lane, Ares, Blue Owl, Oaktree, Sixth Street, Antares, Fortress, Cerberus, Barings, PGIM, Guggenheim, First Eagle, Voya_
+_Updated 2026-12-01 20:50 UTC · watching 85 sources · ⚠️ 49 failing: Morgan Stanley, Citi, Wells Fargo, Barclays, Deutsche Bank, State Street, Northern Trust, RBC, BMO, TD, Mizuho, Baird, Raymond James, Truist, Morningstar, Piper Sandler, Northland Capital Markets, BlackRock, Vanguard, Fidelity, Capital Group, T. Rowe Price, Wellington, PIMCO, Invesco, AllianceBernstein, Neuberger Berman, Nuveen / TIAA, American Century, Dodge & Cox, Blackstone, Blackstone (campus), Apollo, Carlyle, Bain Capital, Brookfield, Hamilton Lane, Ares, Blue Owl, Oaktree, Sixth Street, Antares, Fortress, Cerberus, Barings, PGIM, Guggenheim, First Eagle, Voya_
 
-## 🎯 AM / ER / credit internships — open now (8)
+## 🎯 AM / ER / credit internships — open now (9)
 
 | Found | Firm | Role | Location | Who can apply |
 |---|---|---|---|---|
+| 2026-12-01 | Stifel / KBW | [1919 Internship – Investment Team](https://careers-stifel.icims.com/jobs/12170/1919-internship-%e2%80%93-investment-team/job) |  | no class year listed; check eligibility |
 | 2026-12-01 | William Blair | [2028 Investment Banking Summer Analyst, Leveraged Finance](https://www.williamblair.com/Careers/job-description?gh_jid=5280560007) | Chicago, Illinois, United States | summer 2028 (after junior year) |
 | 2026-11-06 | Voya | [Summer Intern – Renewable Energy Infrastructure Debt](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/New-York-NY/Summer-Intern---Renewable-Energy-Infrastructure-Debt_JR0033386) | New York, NY | no class year listed; check eligibility |
 | 2026-11-04 | OHA (Oak Hill Advisors) | [Fall Interest Form - Internship Program Summer 2028](https://job-boards.greenhouse.io/oakhilladvisors/jobs/4385083009) | New York, NY, USA | summer 2028 (after junior year) |
@@ -29,29 +30,33 @@ _Updated 2026-12-01 03:02 UTC · watching 85 sources · ⚠️ 49 failing: Morga
 
 | Found | Firm | Role | Location | Who can apply |
 |---|---|---|---|---|
+| 2026-12-01 | JPMorgan | [2028 Global Investment Banking Summer Analyst Program - Los Angeles](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812896) | Los Angeles, CA, United States | summer 2028 (after junior year) |
+| 2026-12-01 | Jefferies | [2028 Fixed Income Sales & Trading Summer Analyst - New York](https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2059-2028-Fixed-Income-Sales-Trading-Summer-Analyst-New-York/en-GB) |  | summer 2028 (after junior year) |
+| 2026-12-01 | Jefferies | [2028 Equity Sales & Trading Summer Analyst - New York](https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2061-2028-Equity-Sales-Trading-Summer-Analyst-New-York/en-GB) |  | summer 2028 (after junior year) |
+| 2026-12-01 | Jefferies | [2028 Equity Sales & Trading Quantitative Summer Analyst - New York](https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2060-2028-Equity-Sales-Trading-Quantitative-Summer-Analyst-New-York/en-GB) |  | summer 2028 (after junior year) |
 | 2026-12-01 | William Blair | [2028 Investment Banking Summer Analyst](https://www.williamblair.com/Careers/job-description?gh_jid=5279333007) | Atlanta, Georgia; Boston, Massachusetts; Charlotte, North Ca | summer 2028 (after junior year) |
-| 2026-12-01 | William Blair | [2028 Investment Banking Summer Analyst, Enterprise Value Debt Advisory](https://www.williamblair.com/Careers/job-description?gh_jid=5280570007) | New York, New York; San Francisco, California | summer 2028 (after junior year) |
-| 2026-12-01 | William Blair | [2028 Investment Banking Summer Analyst, Equity Capital Markets](https://www.williamblair.com/Careers/job-description?gh_jid=5280562007) | Chicago, Illinois, United States; New York, New York | summer 2028 (after junior year) |
-| 2026-12-01 | William Blair | [2028 Investment Banking Summer Analyst, Financial Sponsors Group](https://www.williamblair.com/Careers/job-description?gh_jid=5279426007) | New York, New York | summer 2028 (after junior year) |
-| 2026-12-01 | William Blair | [2028 Investment Banking Summer Analyst, Fund Placement](https://www.williamblair.com/Careers/job-description?gh_jid=5279428007) | New York, New York | summer 2028 (after junior year) |
-| 2026-12-01 | William Blair | [2028 Investment Banking Summer Analyst, Life Sciences](https://www.williamblair.com/Careers/job-description?gh_jid=5279427007) | Chicago, Illinois, United States; New York, New York | summer 2028 (after junior year) |
-| 2026-12-01 | William Blair | [2028 Investment Banking Summer Analyst, Private Capital Markets](https://www.williamblair.com/Careers/job-description?gh_jid=5280561007) | Chicago, Illinois, United States | summer 2028 (after junior year) |
 | 2026-12-01 | William Blair | [2028 Investment Banking Summer Analyst, Secondary Advisory](https://www.williamblair.com/Careers/job-description?gh_jid=5279425007) | New York, New York | summer 2028 (after junior year) |
-| 2026-12-01 | Stifel / KBW | [2028 Eaton Partners Project Management/Execution Summer Analyst - Stamford](https://careers-stifel.icims.com/jobs/11939/2028-eaton-partners-project-management-execution-summer-analyst---stamford/job) |  | summer 2028 (after junior year) |
-| 2026-12-01 | Stifel / KBW | [2028 Eaton Partners Private Capital Advisory Summer Analyst - New York](https://careers-stifel.icims.com/jobs/11906/2028-eaton-partners-private-capital-advisory-summer-analyst---new-york/job) |  | summer 2028 (after junior year) |
-| 2026-12-01 | Stifel / KBW | [1919 Internship - Marketing & Growth Team](https://careers-stifel.icims.com/jobs/11873/1919-internship---marketing-%26-growth-team/job) |  | no class year listed; check eligibility |
-| 2026-12-01 | Stifel / KBW | [2028 KBW Investment Banking Summer Analyst - St. Louis](https://careers-stifel.icims.com/jobs/11842/2028-kbw-investment-banking-summer-analyst---st.-louis/job) |  | summer 2028 (after junior year) |
-| 2026-12-01 | Stifel / KBW | [2028 KBW Investment Banking Summer Analyst - San Francisco](https://careers-stifel.icims.com/jobs/11841/2028-kbw-investment-banking-summer-analyst---san-francisco/job) |  | summer 2028 (after junior year) |
-| 2026-12-01 | Stifel / KBW | [2028 KBW Investment Banking Summer Analyst - Richmond](https://careers-stifel.icims.com/jobs/11840/2028-kbw-investment-banking-summer-analyst---richmond/job) |  | summer 2028 (after junior year) |
-| 2026-12-01 | Stifel / KBW | [2028 KBW Investment Banking Summer Analyst - Chicago](https://careers-stifel.icims.com/jobs/11747/2028-kbw-investment-banking-summer-analyst---chicago/job) |  | summer 2028 (after junior year) |
-| 2026-12-01 | Stifel / KBW | [2028 KBW Investment Banking Summer Analyst - Atlanta](https://careers-stifel.icims.com/jobs/11746/2028-kbw-investment-banking-summer-analyst---atlanta/job) |  | summer 2028 (after junior year) |
-| 2026-12-01 | Stifel / KBW | [2028 Stifel Investment Banking Summer Analyst - St. Louis](https://careers-stifel.icims.com/jobs/11745/2028-stifel-investment-banking-summer-analyst---st.-louis/job) |  | summer 2028 (after junior year) |
-| 2026-12-01 | Stifel / KBW | [2028 Stifel Investment Banking Summer Analyst - Houston](https://careers-stifel.icims.com/jobs/11744/2028-stifel-investment-banking-summer-analyst---houston/job) |  | summer 2028 (after junior year) |
-| 2026-12-01 | Stifel / KBW | [2028 Stifel Investment Banking Summer Analyst - Boston](https://careers-stifel.icims.com/jobs/11743/2028-stifel-investment-banking-summer-analyst---boston/job) |  | summer 2028 (after junior year) |
-| 2026-12-01 | Stifel / KBW | [2028 Stifel Investment Banking Summer Analyst - Baltimore](https://careers-stifel.icims.com/jobs/11742/2028-stifel-investment-banking-summer-analyst---baltimore/job) |  | summer 2028 (after junior year) |
-| 2026-12-01 | Stifel / KBW | [2028 Stifel Capital Structure Advisory Summer Analyst - New York](https://careers-stifel.icims.com/jobs/11741/2028-stifel-capital-structure-advisory-summer-analyst---new-york/job) |  | summer 2028 (after junior year) |
-| 2026-12-01 | Stifel / KBW | [2028 KBW Investment Banking Summer Analyst - New York](https://careers-stifel.icims.com/jobs/11642/2028-kbw-investment-banking-summer-analyst---new-york/job) |  | summer 2028 (after junior year) |
+| 2026-12-01 | William Blair | [2028 Investment Banking Summer Analyst, Financial Sponsors Group](https://www.williamblair.com/Careers/job-description?gh_jid=5279426007) | New York, New York | summer 2028 (after junior year) |
+| 2026-12-01 | William Blair | [2028 Investment Banking Summer Analyst, Life Sciences](https://www.williamblair.com/Careers/job-description?gh_jid=5279427007) | Chicago, Illinois, United States; New York, New York | summer 2028 (after junior year) |
+| 2026-12-01 | William Blair | [2028 Investment Banking Summer Analyst, Fund Placement](https://www.williamblair.com/Careers/job-description?gh_jid=5279428007) | New York, New York | summer 2028 (after junior year) |
+| 2026-12-01 | William Blair | [2028 Investment Banking Summer Analyst, Private Capital Markets](https://www.williamblair.com/Careers/job-description?gh_jid=5280561007) | Chicago, Illinois, United States | summer 2028 (after junior year) |
+| 2026-12-01 | William Blair | [2028 Investment Banking Summer Analyst, Equity Capital Markets](https://www.williamblair.com/Careers/job-description?gh_jid=5280562007) | Chicago, Illinois, United States; New York, New York | summer 2028 (after junior year) |
+| 2026-12-01 | William Blair | [2028 Investment Banking Summer Analyst, Enterprise Value Debt Advisory](https://www.williamblair.com/Careers/job-description?gh_jid=5280570007) | New York, New York; San Francisco, California | summer 2028 (after junior year) |
 | 2026-12-01 | Stifel / KBW | [2028 Stifel Investment Banking Summer Analyst - New York](https://careers-stifel.icims.com/jobs/11609/2028-stifel-investment-banking-summer-analyst---new-york/job) |  | summer 2028 (after junior year) |
+| 2026-12-01 | Stifel / KBW | [2028 KBW Investment Banking Summer Analyst - New York](https://careers-stifel.icims.com/jobs/11642/2028-kbw-investment-banking-summer-analyst---new-york/job) |  | summer 2028 (after junior year) |
+| 2026-12-01 | Stifel / KBW | [2028 Stifel Capital Structure Advisory Summer Analyst - New York](https://careers-stifel.icims.com/jobs/11741/2028-stifel-capital-structure-advisory-summer-analyst---new-york/job) |  | summer 2028 (after junior year) |
+| 2026-12-01 | Stifel / KBW | [2028 Stifel Investment Banking Summer Analyst - Baltimore](https://careers-stifel.icims.com/jobs/11742/2028-stifel-investment-banking-summer-analyst---baltimore/job) |  | summer 2028 (after junior year) |
+| 2026-12-01 | Stifel / KBW | [2028 Stifel Investment Banking Summer Analyst - Boston](https://careers-stifel.icims.com/jobs/11743/2028-stifel-investment-banking-summer-analyst---boston/job) |  | summer 2028 (after junior year) |
+| 2026-12-01 | Stifel / KBW | [2028 Stifel Investment Banking Summer Analyst - Houston](https://careers-stifel.icims.com/jobs/11744/2028-stifel-investment-banking-summer-analyst---houston/job) |  | summer 2028 (after junior year) |
+| 2026-12-01 | Stifel / KBW | [2028 Stifel Investment Banking Summer Analyst - St. Louis](https://careers-stifel.icims.com/jobs/11745/2028-stifel-investment-banking-summer-analyst---st.-louis/job) |  | summer 2028 (after junior year) |
+| 2026-12-01 | Stifel / KBW | [2028 KBW Investment Banking Summer Analyst - Atlanta](https://careers-stifel.icims.com/jobs/11746/2028-kbw-investment-banking-summer-analyst---atlanta/job) |  | summer 2028 (after junior year) |
+| 2026-12-01 | Stifel / KBW | [2028 KBW Investment Banking Summer Analyst - Chicago](https://careers-stifel.icims.com/jobs/11747/2028-kbw-investment-banking-summer-analyst---chicago/job) |  | summer 2028 (after junior year) |
+| 2026-12-01 | Stifel / KBW | [2028 KBW Investment Banking Summer Analyst - Richmond](https://careers-stifel.icims.com/jobs/11840/2028-kbw-investment-banking-summer-analyst---richmond/job) |  | summer 2028 (after junior year) |
+| 2026-12-01 | Stifel / KBW | [2028 KBW Investment Banking Summer Analyst - San Francisco](https://careers-stifel.icims.com/jobs/11841/2028-kbw-investment-banking-summer-analyst---san-francisco/job) |  | summer 2028 (after junior year) |
+| 2026-12-01 | Stifel / KBW | [2028 KBW Investment Banking Summer Analyst - St. Louis](https://careers-stifel.icims.com/jobs/11842/2028-kbw-investment-banking-summer-analyst---st.-louis/job) |  | summer 2028 (after junior year) |
+| 2026-12-01 | Stifel / KBW | [1919 Internship - Marketing & Growth Team](https://careers-stifel.icims.com/jobs/11873/1919-internship---marketing-%26-growth-team/job) |  | no class year listed; check eligibility |
+| 2026-12-01 | Stifel / KBW | [2028 Eaton Partners Private Capital Advisory Summer Analyst - New York](https://careers-stifel.icims.com/jobs/11906/2028-eaton-partners-private-capital-advisory-summer-analyst---new-york/job) |  | summer 2028 (after junior year) |
+| 2026-12-01 | Stifel / KBW | [2028 Eaton Partners Project Management/Execution Summer Analyst - Stamford](https://careers-stifel.icims.com/jobs/11939/2028-eaton-partners-project-management-execution-summer-analyst---stamford/job) |  | summer 2028 (after junior year) |
 | 2026-11-25 | Stifel / KBW | [1919 Internship – Investment Processes and Project Management](https://careers-stifel.icims.com/jobs/11576/1919-internship-%e2%80%93-investment-processes-and-project-management/job) |  | no class year listed; check eligibility |
 | 2026-11-24 | JPMorgan | [2027 Latin American Debt Capital Markets Analyst Internship – Emerging Talent Summer Experience Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811409) | New York, NY, United States | open to class of 2029 |
 | 2026-11-24 | JPMorgan | [2027 Market Sales Analyst Internship – Emerging Talent Summer Experience Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811687) | New York, NY, United States | open to class of 2029 |
@@ -88,10 +93,6 @@ _Updated 2026-12-01 03:02 UTC · watching 85 sources · ⚠️ 49 failing: Morga
 | 2026-11-04 | Lazard | [2028 Summer Analyst - Chicago Healthcare](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6766) | Chicago, United States | summer 2028 (after junior year) |
 | 2026-11-04 | Lazard | [2028 Summer Analyst - New York Corporate Finance Advisory](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6767) | New York, United States | summer 2028 (after junior year) |
 | 2026-11-04 | Lazard | [2028 Summer Analyst - New York M&A / Restructuring Generalist](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6768) | New York, United States | summer 2028 (after junior year) |
-| 2026-11-04 | Bank of America | [Bank of America \| Early Insights Event](https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/2/opp/15242-Bank-of-America-Early-Insights-Event/en-GB) |  | for sophomores |
-| 2026-11-04 | Jefferies | [2028 Investment Banking Summer Analyst Program – New York, Municipals Group](https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2028-2028-Investment-Banking-Summer-Analyst-Program-New-York-Municipals-Group/en-GB) |  | summer 2028 (after junior year) |
-| 2026-11-04 | Jefferies | [2028 Investment Banking Summer Analyst Program – New York, Israel Coverage Group](https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2030-2028-Investment-Banking-Summer-Analyst-Program-New-York-Israel-Coverage-Group/en-GB) |  | summer 2028 (after junior year) |
-| 2026-11-04 | Jefferies | [2028 Investment Banking Summer Analyst Program - New York,  LP Advisory Group](https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2056-2028-Investment-Banking-Summer-Analyst-Program-New-York-LP-Advisory-Group/en-GB) |  | summer 2028 (after junior year) |
 | 2026-11-04 | Nomura | [2027 - Discover Nomura Programme  -  Insight Programme](https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1478-2027-Discover-Nomura-Programme-Insight-Programme/en-GB) |  | for sophomores |
 | 2026-11-04 | Baird | [Internship - Investment Banking Analyst, Energy (Summer 2028)](https://baird.wd1.myworkdayjobs.com/Careers/job/TX-Houston/Internship---Investment-Banking-Analyst--Energy--Summer-2028-_R20261257-1) | TX-Houston | summer 2028 (after junior year) |
 | 2026-11-04 | Invesco | [Quantitative Intern - Portfolio Engineering and Analytics](https://invesco.wd1.myworkdayjobs.com/IVZ/job/Boston-Massachusetts/Quantitative-Intern---Portfolio-Engineering-and-Analytics_R-15665-2) | Boston, Massachusetts | no class year listed; check eligibility |
@@ -140,32 +141,32 @@ _Updated 2026-12-01 03:02 UTC · watching 85 sources · ⚠️ 49 failing: Morga
 | Firm | System | Status | Matches open |
 |---|---|---|---|
 | Goldman Sachs | goldman | ✅ | 0 |
-| JPMorgan | oracle | ✅ | 3 |
-| Morgan Stanley | workday | ⚠️ failing (5 runs): HTTP 429: Workday is refusing requests from this server right now | 4 |
-| Bank of America | oleeo | ✅ | 1 |
-| Citi | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Wells Fargo | workday | ⚠️ failing (1 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
-| Barclays | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Deutsche Bank | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| JPMorgan | oracle | ✅ | 4 |
+| Morgan Stanley | workday | ⚠️ failing (6 runs): HTTP 429: Workday is refusing requests from this server right now | 4 |
+| Bank of America | oleeo | ✅ | 0 |
+| Citi | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Wells Fargo | workday | ⚠️ failing (2 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| Barclays | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Deutsche Bank | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | BNY | oracle | ✅ | 0 |
-| State Street | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
-| Northern Trust | workday | ⚠️ failing (19 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| RBC | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 6 |
-| BMO | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| TD | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
-| Mizuho | workday | ⚠️ failing (19 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| State Street | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| Northern Trust | workday | ⚠️ failing (20 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| RBC | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 6 |
+| BMO | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| TD | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| Mizuho | workday | ⚠️ failing (20 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | Nomura | oleeo | ✅ | 1 |
 | Jefferies | oleeo | ✅ | 10 |
 | Evercore | oleeo | ✅ | 0 |
 | Lazard | oracle | ✅ | 14 |
 | William Blair | greenhouse | ✅ | 9 |
-| Baird | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
-| Raymond James | workday | ⚠️ failing (19 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Stifel / KBW | icims | ✅ | 17 |
-| Truist | workday | ⚠️ failing (19 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Morningstar | workday | ⚠️ failing (19 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Piper Sandler | workday | ⚠️ failing (37 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Northland Capital Markets | workday | ⚠️ failing (37 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Baird | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| Raymond James | workday | ⚠️ failing (20 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Stifel / KBW | icims | ✅ | 18 |
+| Truist | workday | ⚠️ failing (20 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Morningstar | workday | ⚠️ failing (20 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Piper Sandler | workday | ⚠️ failing (38 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Northland Capital Markets | workday | ⚠️ failing (38 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | Citizens JMP | oracle | ✅ | 0 |
 | B. Riley | smartrecruiters | ✅ | 0 |
 | Needham | oleeo | ✅ | 0 |
@@ -179,51 +180,51 @@ _Updated 2026-12-01 03:02 UTC · watching 85 sources · ⚠️ 49 failing: Morga
 | H.C. Wainwright | page | ✅ | 0 |
 | Ladenburg Thalmann | page | ✅ | 0 |
 | Oppenheimer | page | ✅ | 0 |
-| BlackRock | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Vanguard | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 13 |
-| Fidelity | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Capital Group | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| T. Rowe Price | workday | ⚠️ failing (41 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Wellington | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| PIMCO | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Invesco | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| BlackRock | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Vanguard | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 13 |
+| Fidelity | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Capital Group | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| T. Rowe Price | workday | ⚠️ failing (42 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Wellington | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| PIMCO | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Invesco | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
 | Franklin Templeton | phenom | ✅ | 0 |
-| AllianceBernstein | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Neuberger Berman | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Nuveen / TIAA | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
-| American Century | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
-| Dodge & Cox | workday | ⚠️ failing (43 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| AllianceBernstein | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Neuberger Berman | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Nuveen / TIAA | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| American Century | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| Dodge & Cox | workday | ⚠️ failing (44 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
 | Artisan Partners | greenhouse | ✅ | 0 |
 | Harris / Oakmark | greenhouse | ✅ | 0 |
 | AQR | greenhouse | ✅ | 0 |
 | Point72 | greenhouse | ✅ | 7 |
 | Millennium | eightfold | ✅ | 0 |
 | Schonfeld | greenhouse | ✅ | 0 |
-| Blackstone | workday | ⚠️ failing (41 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Blackstone (campus) | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Apollo | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Carlyle | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Bain Capital | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Blackstone | workday | ⚠️ failing (42 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Blackstone (campus) | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Apollo | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Carlyle | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Bain Capital | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | TPG / Angelo Gordon | greenhouse | ✅ | 1 |
-| Brookfield | workday | ⚠️ failing (41 runs): HTTP 429: Workday is refusing requests from this server right now | 2 |
-| Hamilton Lane | workday | ⚠️ failing (43 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Ares | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Blue Owl | workday | ⚠️ failing (39 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Oaktree | workday | ⚠️ failing (41 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Sixth Street | workday | ⚠️ failing (39 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Brookfield | workday | ⚠️ failing (42 runs): HTTP 429: Workday is refusing requests from this server right now | 2 |
+| Hamilton Lane | workday | ⚠️ failing (44 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Ares | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Blue Owl | workday | ⚠️ failing (40 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Oaktree | workday | ⚠️ failing (42 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Sixth Street | workday | ⚠️ failing (40 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | HPS | greenhouse | ✅ | 0 |
 | OHA (Oak Hill Advisors) | greenhouse | ✅ | 1 |
-| Antares | workday | ⚠️ failing (43 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Fortress | workday | ⚠️ failing (39 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Cerberus | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Antares | workday | ⚠️ failing (44 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Fortress | workday | ⚠️ failing (40 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Cerberus | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | Audax (Private Debt) | greenhouse | ✅ | 0 |
 | Marathon Asset Management | icims | ✅ | 0 |
 | TCW | icims | ✅ | 0 |
-| Barings | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| PGIM | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Guggenheim | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| First Eagle | workday | ⚠️ failing (38 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Voya | workday | ⚠️ failing (46 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| Barings | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| PGIM | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Guggenheim | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| First Eagle | workday | ⚠️ failing (39 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Voya | workday | ⚠️ failing (47 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
 
 ## Check by hand (no public feed)
 
