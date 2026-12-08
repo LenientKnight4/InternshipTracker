@@ -1436,6 +1436,32 @@
    "title": "2028 Investment Banking Summer Analyst, Enterprise Value Debt Advisory",
    "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5280570007"
   },
+  "gs:190022_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-08T07:33:37+00:00",
+   "location": "Auckland, New Zealand",
+   "open": true,
+   "posted": "2026-12-08",
+   "priority": "low",
+   "source": "Goldman Sachs",
+   "title": "2028 | APEJ | Auckland | Global Advisory & Markets, Investment Banking  | Summer Analyst",
+   "url": "https://higher.gs.com/roles/190022"
+  },
+  "gs:190028_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-08T07:33:37+00:00",
+   "location": "Perth, WA, Australia",
+   "open": true,
+   "posted": "2026-12-08",
+   "priority": "low",
+   "source": "Goldman Sachs",
+   "title": "2028 | APEJ | Perth | Global Advisory & Markets, Corporate Advisory  | Summer Analyst",
+   "url": "https://higher.gs.com/roles/190028"
+  },
   "icims:https://careers-stifel.icims.com:10095": {
    "closed": null,
    "firm": "Stifel / KBW",
@@ -3125,31 +3151,31 @@
   "AllianceBernstein": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "American Century": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "Antares": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 57,
+   "failures": 58,
    "seeded": true
   },
   "Apollo": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "Ares": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "Artisan Partners": {
@@ -3173,7 +3199,7 @@
   "BMO": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "BNY": {
@@ -3197,13 +3223,13 @@
   "Bain Capital": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "Baird": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "Bank of America": {
@@ -3215,43 +3241,43 @@
   "Barclays": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "Barings": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "BlackRock": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "Blackstone": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 55,
+   "failures": 56,
    "seeded": true
   },
   "Blackstone (campus)": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "Blue Owl": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 53,
+   "failures": 54,
    "seeded": true
   },
   "Brookfield": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 55,
+   "failures": 56,
    "seeded": true
   },
   "Canaccord Genuity": {
@@ -3263,25 +3289,25 @@
   "Capital Group": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "Carlyle": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "Cerberus": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "Citi": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "Citizens JMP": {
@@ -3299,13 +3325,13 @@
   "Deutsche Bank": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "Dodge & Cox": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 57,
+   "failures": 58,
    "seeded": true
   },
   "Evercore": {
@@ -3317,19 +3343,19 @@
   "Fidelity": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "First Eagle": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 52,
+   "failures": 53,
    "seeded": true
   },
   "Fortress": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 53,
+   "failures": 54,
    "seeded": true
   },
   "Franklin Templeton": {
@@ -3347,7 +3373,7 @@
   "Guggenheim": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "H.C. Wainwright": {
@@ -3365,7 +3391,7 @@
   "Hamilton Lane": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 57,
+   "failures": 58,
    "seeded": true
   },
   "Harris / Oakmark": {
@@ -3377,7 +3403,7 @@
   "Invesco": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "JPMorgan": {
@@ -3425,19 +3451,19 @@
   "Mizuho": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 33,
+   "failures": 34,
    "seeded": true
   },
   "Morgan Stanley": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 9,
+   "failures": 10,
    "seeded": true
   },
   "Morningstar": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 33,
+   "failures": 34,
    "seeded": true
   },
   "Needham": {
@@ -3449,7 +3475,7 @@
   "Neuberger Berman": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "Nomura": {
@@ -3461,19 +3487,19 @@
   "Northern Trust": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 33,
+   "failures": 34,
    "seeded": true
   },
   "Northland Capital Markets": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 51,
+   "failures": 52,
    "seeded": false
   },
   "Nuveen / TIAA": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "OHA (Oak Hill Advisors)": {
@@ -3485,7 +3511,7 @@
   "Oaktree": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 55,
+   "failures": 56,
    "seeded": true
   },
   "Oppenheimer": {
@@ -3497,19 +3523,19 @@
   "PGIM": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "PIMCO": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "Piper Sandler": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 51,
+   "failures": 52,
    "seeded": false
   },
   "Point72": {
@@ -3521,13 +3547,13 @@
   "RBC": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "Raymond James": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 33,
+   "failures": 34,
    "seeded": true
   },
   "Roth Capital": {
@@ -3545,13 +3571,13 @@
   "Sixth Street": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 53,
+   "failures": 54,
    "seeded": true
   },
   "State Street": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "Stifel / KBW": {
@@ -3563,7 +3589,7 @@
   "T. Rowe Price": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 55,
+   "failures": 56,
    "seeded": true
   },
   "TCW": {
@@ -3575,7 +3601,7 @@
   "TD": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "TPG / Angelo Gordon": {
@@ -3587,31 +3613,31 @@
   "Truist": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 33,
+   "failures": 34,
    "seeded": true
   },
   "Vanguard": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "Voya": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "Wellington": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "Wells Fargo": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 15,
+   "failures": 16,
    "seeded": true
   },
   "William Blair": {
@@ -3629,7 +3655,7 @@
  },
  "week": {
   "high": 0,
-  "low": 1,
+  "low": 3,
   "medium": 0
  }
 }
