@@ -1,59 +1,11 @@
 # Internship tracker
 
-_Updated 2026-12-14 05:34 UTC · watching 85 sources · ⚠️ 49 failing: Morgan Stanley, Citi, Wells Fargo, Barclays, Deutsche Bank, State Street, Northern Trust, RBC, BMO, TD, Mizuho, Baird, Raymond James, Truist, Morningstar, Piper Sandler, Northland Capital Markets, BlackRock, Vanguard, Fidelity, Capital Group, T. Rowe Price, Wellington, PIMCO, Invesco, AllianceBernstein, Neuberger Berman, Nuveen / TIAA, American Century, Dodge & Cox, Blackstone, Blackstone (campus), Apollo, Carlyle, Bain Capital, Brookfield, Hamilton Lane, Ares, Blue Owl, Oaktree, Sixth Street, Antares, Fortress, Cerberus, Barings, PGIM, Guggenheim, First Eagle, Voya_
+_Updated 2026-12-14 23:18 UTC · watching 85 sources · ⚠️ 49 failing: Morgan Stanley, Citi, Wells Fargo, Barclays, Deutsche Bank, State Street, Northern Trust, RBC, BMO, TD, Mizuho, Baird, Raymond James, Truist, Morningstar, Piper Sandler, Northland Capital Markets, BlackRock, Vanguard, Fidelity, Capital Group, T. Rowe Price, Wellington, PIMCO, Invesco, AllianceBernstein, Neuberger Berman, Nuveen / TIAA, American Century, Dodge & Cox, Blackstone, Blackstone (campus), Apollo, Carlyle, Bain Capital, Brookfield, Hamilton Lane, Ares, Blue Owl, Oaktree, Sixth Street, Antares, Fortress, Cerberus, Barings, PGIM, Guggenheim, First Eagle, Voya_
 
-## 🎯 AM / ER / credit internships — open now (57)
+## 🎯 AM / ER / credit internships — open now (9)
 
 | Found | Firm | Role | Location | Who can apply |
 |---|---|---|---|---|
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Asset & Wealth Management, Quantitative Investing & Solutions \| Summer Analyst](https://higher.gs.com/roles/189893) | New York, NY, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Wilmington \| Asset & Wealth Management, Tax & Trust Services \| Summer Analyst](https://higher.gs.com/roles/190526) | Wilmington, DE, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| West Palm Beach \| Asset & Wealth Management, Public Markets & Investing \| Summer Analyst](https://higher.gs.com/roles/189911) | West Palm Beach, FL, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| West Palm Beach \| Asset & Wealth Management, Private Wealth Management \| Summer Analyst](https://higher.gs.com/roles/189889) | West Palm Beach, FL, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| West Palm Beach, FL, United States \| Asset & Wealth Management, Alternatives Investing \| Summer Analyst](https://higher.gs.com/roles/189917) | West Palm Beach, FL, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Washington D.C. \| Asset & Wealth Management, Private Wealth Management \| Summer Analyst](https://higher.gs.com/roles/189886) | Washington, DC, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Seattle \| Asset & Wealth Management, Private Wealth Management \| Summer Analyst](https://higher.gs.com/roles/189883) | Seattle, WA, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| San Francisco \| Asset & Wealth Management, Private Wealth Management \| Summer Analyst](https://higher.gs.com/roles/189880) | San Francisco, CA, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Salt Lake City \| Asset & Wealth Management, Public Markets & Investing \| Summer Analyst](https://higher.gs.com/roles/189913) | Salt Lake City, UT, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Salt Lake City \| Asset & Wealth Management, Alternatives Client Strategies \| Summer Analyst](https://higher.gs.com/roles/190520) | Salt Lake City, UT, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Pittsburgh \| Asset & Wealth Management, Financial Planning \| Summer Analyst](https://higher.gs.com/roles/189884) | Pittsburgh, PA, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Philadelphia \| Asset & Wealth Management, Private Wealth Management \| Summer Analyst](https://higher.gs.com/roles/189877) | Philadelphia, PA, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Norwalk, CT, United States \| Asset & Wealth Management, Public Markets & Investing \| Summer Analyst](https://higher.gs.com/roles/189915) | Norwalk, CT, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Newport Beach \| Asset & Wealth Management, Financial Planning \| Summer Analyst](https://higher.gs.com/roles/189876) | Newport Beach, CA, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Asset & Wealth Management, Public Markets & Investing \| Summer Analyst](https://higher.gs.com/roles/189892) | New York, NY, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Asset & Wealth Management, Private Wealth Management \| Summer Analyst](https://higher.gs.com/roles/189875) | New York, NY, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Asset & Wealth Management, Portfolio Management \| Summer Analyst](https://higher.gs.com/roles/189905) | New York, NY, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Asset & Wealth Management, Marketing \| Summer Analyst](https://higher.gs.com/roles/189925) | New York, NY, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Investment Banking, Capital Solutions Group, Emerging Markets LatAm \| Summer Analyst](https://higher.gs.com/roles/189900) | New York, NY, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Asset & Wealth Management, Financial Planning \| Summer Analyst](https://higher.gs.com/roles/190518) | New York, NY, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Asset & Wealth Management, Client Solutions (Sales) \| Summer Analyst](https://higher.gs.com/roles/189902) | New York, NY, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Asset & Wealth Management, Business Enablement & Strategy \| Summer Analyst](https://higher.gs.com/roles/189865) | New York, NY, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Investment Banking, Capital Solutions Group \| Summer Analyst](https://higher.gs.com/roles/189897) | New York, NY, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Asset & Wealth Management, Alternatives Investing \| Summer Analyst](https://higher.gs.com/roles/189899) | New York, NY, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Asset & Wealth Management, Alternatives Client Strategies \| Summer Analyst](https://higher.gs.com/roles/189855) | New York, NY, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Morristown \| Asset & Wealth Management, Financial Planning \| Summer Analyst](https://higher.gs.com/roles/189881) | Morristown, NJ, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Miami \| Asset & Wealth Management, Private Wealth Management \| Summer Analyst](https://higher.gs.com/roles/189870) | Miami, FL, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Los Angeles \| Asset & Wealth Management, Private Wealth Management \| Summer Analyst](https://higher.gs.com/roles/189869) | Los Angeles, CA, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Houston \| Asset & Wealth Management, Private Wealth Management \| Summer Analyst](https://higher.gs.com/roles/189864) | Houston, TX, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Houston \| Asset & Wealth Management, Financial Planning \| Summer Analyst](https://higher.gs.com/roles/189873) | Houston, TX, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Detroit \| Asset & Wealth Management, Financial Planning \| Summer Analyst](https://higher.gs.com/roles/189887) | Detroit, MI, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Deerfield \| Asset & Wealth Management, Financial Planning \| Summer Analyst](https://higher.gs.com/roles/189924) | Deerfield, IL, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Dallas Metro Area \| Asset & Wealth Management, Public Markets & Investing \| Summer Analyst](https://higher.gs.com/roles/189909) | Dallas, TX, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Dallas Metro Area \| Asset & Wealth Management, Private Wealth Management \| Summer Analyst](https://higher.gs.com/roles/189861) | Dallas, TX, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Dallas Metro Area \| Asset & Wealth Management, Portfolio Management \| Summer Analyst](https://higher.gs.com/roles/189907) | Dallas, TX, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Dallas Metro Area \| Asset & Wealth Management, Financial Planning \| Summer Analyst](https://higher.gs.com/roles/189871) | Dallas, TX, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Dallas Metro Area \| Asset & Wealth Management, Business Enablement & Strategy \| Summer Analyst](https://higher.gs.com/roles/189863) | Dallas, TX, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Dallas Metro Area \| Asset & Wealth Management, Alternatives Investing \| Summer Analyst](https://higher.gs.com/roles/189860) | Dallas, TX, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Chicago \| Asset & Wealth Management, Private Wealth Management \| Summer Analyst](https://higher.gs.com/roles/189859) | Chicago, IL, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Chicago \| Asset & Wealth Management, Client Solutions (Sales) \| Summer Analyst](https://higher.gs.com/roles/190608) | Chicago, IL, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Boston \| Asset & Wealth Management, Private Wealth Management \| Summer Analyst](https://higher.gs.com/roles/189854) | Boston, MA, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Boston \| Asset & Wealth Management, Financial Planning \| Summer Analyst](https://higher.gs.com/roles/190517) | Boston, MA, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Global Investment Research Division, Macro Research \| Summer Analyst](https://higher.gs.com/roles/189920) | New York, NY, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Global Investment Research Division, Equity Research \| Summer Analyst](https://higher.gs.com/roles/189919) | New York, NY, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Atlanta \| Asset & Wealth Management, Private Wealth Management \| Summer Analyst](https://higher.gs.com/roles/189895) | Atlanta, GA, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Atlanta \| Asset & Wealth Management, Financial Planning \| Summer Analyst](https://higher.gs.com/roles/189879) | Atlanta, GA, United States | summer 2028 (after junior year) |
-| 2026-12-12 | Goldman Sachs | [2028 \| Americas \| Albany \| Asset & Wealth Management, Financial Planning \| Summer Analyst](https://higher.gs.com/roles/189867) | Albany, NY, United States | summer 2028 (after junior year) |
-| 2026-12-12 | Goldman Sachs | [2028 \| Americas \| Albany \| Asset & Wealth Management, Tax & Trust Services \| Summer Analyst](https://higher.gs.com/roles/190521) | Albany, NY, United States | summer 2028 (after junior year) |
 | 2026-12-01 | Stifel / KBW | [1919 Internship – Investment Team](https://careers-stifel.icims.com/jobs/12170/1919-internship-%e2%80%93-investment-team/job) |  | no class year listed; check eligibility |
 | 2026-12-01 | William Blair | [2028 Investment Banking Summer Analyst, Leveraged Finance](https://www.williamblair.com/Careers/job-description?gh_jid=5280560007) | Chicago, Illinois, United States | summer 2028 (after junior year) |
 | 2026-11-06 | Voya | [Summer Intern – Renewable Energy Infrastructure Debt](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/New-York-NY/Summer-Intern---Renewable-Energy-Infrastructure-Debt_JR0033386) | New York, NY | no class year listed; check eligibility |
@@ -73,26 +25,12 @@ _Updated 2026-12-14 05:34 UTC · watching 85 sources · ⚠️ 49 failing: Morga
 | 2026-11-19 | Loop Capital | [Summer Internship Program](https://www.loopcapital.com/careers/internships/) |  | no class year listed; check eligibility |
 | 2026-11-04 | Brookfield | [Intern, Global Client Group](https://brookfield.wd5.myworkdayjobs.com/brookfield/job/New-York-New-York/Intern--Global-Client-Group_R2053582) | New York, New York | no class year listed; check eligibility |
 
-<details><summary><b>Lower priority (IB, tech, ops, events) — open now (93)</b></summary>
+<details><summary><b>Lower priority (IB, tech, ops, events) — open now (78)</b></summary>
 
 
 | Found | Firm | Role | Location | Who can apply |
 |---|---|---|---|---|
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| West Palm Beach \| FICC and Equities, Sales and Trading \| Summer Analyst](https://higher.gs.com/roles/189858) | West Palm Beach, FL, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Dallas \| FICC and Equities, Sales and Trading \| Summer Analyst](https://higher.gs.com/roles/189862) | Dallas, TX, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Houston \| FICC and Equities, Sales and Trading \| Summer Analyst](https://higher.gs.com/roles/189872) | Houston, TX, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| San Francisco \| Investment Banking \| Summer Analyst](https://higher.gs.com/roles/189885) | San Francisco, CA, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Investment Banking,  Classic \| Summer Analyst](https://higher.gs.com/roles/189903) | New York, NY, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Los Angeles \| Investment Banking \| Summer Analyst](https://higher.gs.com/roles/189894) | Los Angeles, CA, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Houston \| Insight Day \| Summer Analyst](https://higher.gs.com/roles/187871) | Houston, TX, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Dallas \| Investment Banking, Classic \| Summer Analyst](https://higher.gs.com/roles/189888) | Dallas, TX, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| FICC and Equities, Sales and Trading \| Summer Analyst](https://higher.gs.com/roles/189896) | New York, NY, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| San Francisco \| FICC and Equities, Sales and Trading \| Summer Analyst](https://higher.gs.com/roles/189866) | San Francisco, CA, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Boston \| FICC and Equities, Sales and Trading \| Summer Analyst](https://higher.gs.com/roles/189853) | Boston, MA, United States | summer 2028 (after junior year) |
-| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Chicago \| Investment Banking, Classic \| Summer Analyst](https://higher.gs.com/roles/189891) | Chicago, IL, United States | summer 2028 (after junior year) |
 | 2026-12-11 | Stifel / KBW | [Branch Intern](https://careers-stifel.icims.com/jobs/13391/branch-intern/job) |  | no class year listed; check eligibility |
-| 2026-12-08 | Goldman Sachs | [2028 \| APEJ \| Auckland \| Global Advisory & Markets, Investment Banking  \| Summer Analyst](https://higher.gs.com/roles/190022) | Auckland, New Zealand | summer 2028 (after junior year) |
-| 2026-12-08 | Goldman Sachs | [2028 \| APEJ \| Perth \| Global Advisory & Markets, Corporate Advisory  \| Summer Analyst](https://higher.gs.com/roles/190028) | Perth, WA, Australia | summer 2028 (after junior year) |
 | 2026-12-03 | JPMorgan | [2027 Corporate Tax Internship - Emerging Talent Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812023) | Jersey City, NJ, United States; Columbus, OH, United States; | open to class of 2029 |
 | 2026-12-01 | Jefferies | [2028 Fixed Income Sales & Trading Summer Analyst - New York](https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2059-2028-Fixed-Income-Sales-Trading-Summer-Analyst-New-York/en-GB) |  | summer 2028 (after junior year) |
 | 2026-12-01 | Jefferies | [2028 Equity Sales & Trading Quantitative Summer Analyst - New York](https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2060-2028-Equity-Sales-Trading-Quantitative-Summer-Analyst-New-York/en-GB) |  | summer 2028 (after junior year) |
@@ -122,7 +60,6 @@ _Updated 2026-12-14 05:34 UTC · watching 85 sources · ⚠️ 49 failing: Morga
 | 2026-12-01 | Stifel / KBW | [2028 Eaton Partners Project Management/Execution Summer Analyst - Stamford](https://careers-stifel.icims.com/jobs/11939/2028-eaton-partners-project-management-execution-summer-analyst---stamford/job) |  | summer 2028 (after junior year) |
 | 2026-11-25 | Stifel / KBW | [1919 Internship – Investment Processes and Project Management](https://careers-stifel.icims.com/jobs/11576/1919-internship-%e2%80%93-investment-processes-and-project-management/job) |  | no class year listed; check eligibility |
 | 2026-11-24 | JPMorgan | [2027 Latin American Debt Capital Markets Analyst Internship – Emerging Talent Summer Experience Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811409) | New York, NY, United States | open to class of 2029 |
-| 2026-11-19 | Stifel / KBW | [Branch Intern](https://careers-stifel.icims.com/jobs/10095/branch-intern/job) |  | no class year listed; check eligibility |
 | 2026-11-13 | TD | [Intern - TDS](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Houston-Texas/Intern---TDS_R_1522219) | Houston, Texas | no class year listed; check eligibility |
 | 2026-11-12 | Nuveen / TIAA | [2027 Early Talent Internship: Marketing & Communications, Sports Sponsorships, Folds of Honor](https://tiaa.wd1.myworkdayjobs.com/Search/job/Charlotte-NC-USA/XMLNAME-2027-Early-Talent-Internship--Marketing---Communications--Sports-Sponsorships--Folds-of-Honor_R261000122-1) | 4 Locations | open to class of 2029 |
 | 2026-11-11 | Lazard | [2028 Summer Analyst - Lazard CL: New York Private Capital Advisory](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6801) | New York, United States | summer 2028 (after junior year) |
@@ -175,11 +112,59 @@ _Updated 2026-12-14 05:34 UTC · watching 85 sources · ⚠️ 49 failing: Morga
 
 </details>
 
-<details><summary><b>Closed in the last 30 days (2)</b></summary>
+<details><summary><b>Closed in the last 30 days (50)</b></summary>
 
 
 | Found | Firm | Role | Location | Who can apply | Closed |
 |---|---|---|---|---|---|
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Boston \| Asset & Wealth Management, Private Wealth Management \| Summer Analyst](https://higher.gs.com/roles/189854) | Boston, MA, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Asset & Wealth Management, Alternatives Client Strategies \| Summer Analyst](https://higher.gs.com/roles/189855) | New York, NY, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Chicago \| Asset & Wealth Management, Private Wealth Management \| Summer Analyst](https://higher.gs.com/roles/189859) | Chicago, IL, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Dallas Metro Area \| Asset & Wealth Management, Alternatives Investing \| Summer Analyst](https://higher.gs.com/roles/189860) | Dallas, TX, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Dallas Metro Area \| Asset & Wealth Management, Private Wealth Management \| Summer Analyst](https://higher.gs.com/roles/189861) | Dallas, TX, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Dallas Metro Area \| Asset & Wealth Management, Business Enablement & Strategy \| Summer Analyst](https://higher.gs.com/roles/189863) | Dallas, TX, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Houston \| Asset & Wealth Management, Private Wealth Management \| Summer Analyst](https://higher.gs.com/roles/189864) | Houston, TX, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Asset & Wealth Management, Business Enablement & Strategy \| Summer Analyst](https://higher.gs.com/roles/189865) | New York, NY, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Los Angeles \| Asset & Wealth Management, Private Wealth Management \| Summer Analyst](https://higher.gs.com/roles/189869) | Los Angeles, CA, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Miami \| Asset & Wealth Management, Private Wealth Management \| Summer Analyst](https://higher.gs.com/roles/189870) | Miami, FL, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Dallas Metro Area \| Asset & Wealth Management, Financial Planning \| Summer Analyst](https://higher.gs.com/roles/189871) | Dallas, TX, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Houston \| Asset & Wealth Management, Financial Planning \| Summer Analyst](https://higher.gs.com/roles/189873) | Houston, TX, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Asset & Wealth Management, Private Wealth Management \| Summer Analyst](https://higher.gs.com/roles/189875) | New York, NY, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Newport Beach \| Asset & Wealth Management, Financial Planning \| Summer Analyst](https://higher.gs.com/roles/189876) | Newport Beach, CA, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Philadelphia \| Asset & Wealth Management, Private Wealth Management \| Summer Analyst](https://higher.gs.com/roles/189877) | Philadelphia, PA, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Atlanta \| Asset & Wealth Management, Financial Planning \| Summer Analyst](https://higher.gs.com/roles/189879) | Atlanta, GA, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| San Francisco \| Asset & Wealth Management, Private Wealth Management \| Summer Analyst](https://higher.gs.com/roles/189880) | San Francisco, CA, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Morristown \| Asset & Wealth Management, Financial Planning \| Summer Analyst](https://higher.gs.com/roles/189881) | Morristown, NJ, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Seattle \| Asset & Wealth Management, Private Wealth Management \| Summer Analyst](https://higher.gs.com/roles/189883) | Seattle, WA, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Pittsburgh \| Asset & Wealth Management, Financial Planning \| Summer Analyst](https://higher.gs.com/roles/189884) | Pittsburgh, PA, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Washington D.C. \| Asset & Wealth Management, Private Wealth Management \| Summer Analyst](https://higher.gs.com/roles/189886) | Washington, DC, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Detroit \| Asset & Wealth Management, Financial Planning \| Summer Analyst](https://higher.gs.com/roles/189887) | Detroit, MI, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| West Palm Beach \| Asset & Wealth Management, Private Wealth Management \| Summer Analyst](https://higher.gs.com/roles/189889) | West Palm Beach, FL, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Asset & Wealth Management, Public Markets & Investing \| Summer Analyst](https://higher.gs.com/roles/189892) | New York, NY, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Asset & Wealth Management, Quantitative Investing & Solutions \| Summer Analyst](https://higher.gs.com/roles/189893) | New York, NY, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Atlanta \| Asset & Wealth Management, Private Wealth Management \| Summer Analyst](https://higher.gs.com/roles/189895) | Atlanta, GA, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Investment Banking, Capital Solutions Group \| Summer Analyst](https://higher.gs.com/roles/189897) | New York, NY, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Asset & Wealth Management, Alternatives Investing \| Summer Analyst](https://higher.gs.com/roles/189899) | New York, NY, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Investment Banking, Capital Solutions Group, Emerging Markets LatAm \| Summer Analyst](https://higher.gs.com/roles/189900) | New York, NY, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Asset & Wealth Management, Client Solutions (Sales) \| Summer Analyst](https://higher.gs.com/roles/189902) | New York, NY, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Asset & Wealth Management, Portfolio Management \| Summer Analyst](https://higher.gs.com/roles/189905) | New York, NY, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Dallas Metro Area \| Asset & Wealth Management, Portfolio Management \| Summer Analyst](https://higher.gs.com/roles/189907) | Dallas, TX, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Dallas Metro Area \| Asset & Wealth Management, Public Markets & Investing \| Summer Analyst](https://higher.gs.com/roles/189909) | Dallas, TX, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| West Palm Beach \| Asset & Wealth Management, Public Markets & Investing \| Summer Analyst](https://higher.gs.com/roles/189911) | West Palm Beach, FL, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Salt Lake City \| Asset & Wealth Management, Public Markets & Investing \| Summer Analyst](https://higher.gs.com/roles/189913) | Salt Lake City, UT, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Norwalk, CT, United States \| Asset & Wealth Management, Public Markets & Investing \| Summer Analyst](https://higher.gs.com/roles/189915) | Norwalk, CT, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| West Palm Beach, FL, United States \| Asset & Wealth Management, Alternatives Investing \| Summer Analyst](https://higher.gs.com/roles/189917) | West Palm Beach, FL, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Global Investment Research Division, Equity Research \| Summer Analyst](https://higher.gs.com/roles/189919) | New York, NY, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Global Investment Research Division, Macro Research \| Summer Analyst](https://higher.gs.com/roles/189920) | New York, NY, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Deerfield \| Asset & Wealth Management, Financial Planning \| Summer Analyst](https://higher.gs.com/roles/189924) | Deerfield, IL, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Asset & Wealth Management, Marketing \| Summer Analyst](https://higher.gs.com/roles/189925) | New York, NY, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Boston \| Asset & Wealth Management, Financial Planning \| Summer Analyst](https://higher.gs.com/roles/190517) | Boston, MA, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| New York \| Asset & Wealth Management, Financial Planning \| Summer Analyst](https://higher.gs.com/roles/190518) | New York, NY, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Salt Lake City \| Asset & Wealth Management, Alternatives Client Strategies \| Summer Analyst](https://higher.gs.com/roles/190520) | Salt Lake City, UT, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Wilmington \| Asset & Wealth Management, Tax & Trust Services \| Summer Analyst](https://higher.gs.com/roles/190526) | Wilmington, DE, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-14 | Goldman Sachs | [2028 \| Americas \| Chicago \| Asset & Wealth Management, Client Solutions (Sales) \| Summer Analyst](https://higher.gs.com/roles/190608) | Chicago, IL, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-12 | Goldman Sachs | [2028 \| Americas \| Albany \| Asset & Wealth Management, Financial Planning \| Summer Analyst](https://higher.gs.com/roles/189867) | Albany, NY, United States | summer 2028 (after junior year) | 2026-12-14 |
+| 2026-12-12 | Goldman Sachs | [2028 \| Americas \| Albany \| Asset & Wealth Management, Tax & Trust Services \| Summer Analyst](https://higher.gs.com/roles/190521) | Albany, NY, United States | summer 2028 (after junior year) | 2026-12-14 |
 | 2026-11-04 | Lazard | [2027 Portfolio Manager Summer Internship](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6613) | New York, United States | open to class of 2029 | 2026-11-17 |
 | 2026-11-04 | Jefferies | [2028 Jefferies Finance Summer Analyst Program - New York, Private Credit](https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2039-2028-Jefferies-Finance-Summer-Analyst-Program-New-York-Private-Credit/en-GB) |  | summer 2028 (after junior year) | 2026-11-17 |
 
@@ -190,33 +175,33 @@ _Updated 2026-12-14 05:34 UTC · watching 85 sources · ⚠️ 49 failing: Morga
 
 | Firm | System | Status | Matches open |
 |---|---|---|---|
-| Goldman Sachs | goldman | ✅ | 62 |
+| Goldman Sachs | goldman | ✅ | 0 |
 | JPMorgan | oracle | ✅ | 2 |
-| Morgan Stanley | workday | ⚠️ failing (20 runs): HTTP 429: Workday is refusing requests from this server right now | 3 |
+| Morgan Stanley | workday | ⚠️ failing (21 runs): HTTP 429: Workday is refusing requests from this server right now | 3 |
 | Bank of America | oleeo | ✅ | 0 |
-| Citi | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Wells Fargo | workday | ⚠️ failing (26 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
-| Barclays | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Deutsche Bank | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Citi | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Wells Fargo | workday | ⚠️ failing (27 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| Barclays | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Deutsche Bank | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | BNY | oracle | ✅ | 0 |
-| State Street | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
-| Northern Trust | workday | ⚠️ failing (44 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| RBC | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 6 |
-| BMO | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| TD | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
-| Mizuho | workday | ⚠️ failing (44 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| State Street | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| Northern Trust | workday | ⚠️ failing (45 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| RBC | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 6 |
+| BMO | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| TD | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| Mizuho | workday | ⚠️ failing (45 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | Nomura | oleeo | ✅ | 1 |
 | Jefferies | oleeo | ✅ | 3 |
 | Evercore | oleeo | ✅ | 0 |
 | Lazard | oracle | ✅ | 14 |
 | William Blair | greenhouse | ✅ | 9 |
-| Baird | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
-| Raymond James | workday | ⚠️ failing (44 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Stifel / KBW | icims | ✅ | 19 |
-| Truist | workday | ⚠️ failing (44 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Morningstar | workday | ⚠️ failing (44 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Piper Sandler | workday | ⚠️ failing (62 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Northland Capital Markets | workday | ⚠️ failing (62 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Baird | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| Raymond James | workday | ⚠️ failing (45 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Stifel / KBW | icims | ✅ | 18 |
+| Truist | workday | ⚠️ failing (45 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Morningstar | workday | ⚠️ failing (45 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Piper Sandler | workday | ⚠️ failing (63 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Northland Capital Markets | workday | ⚠️ failing (63 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | Citizens JMP | oracle | ✅ | 0 |
 | B. Riley | smartrecruiters | ✅ | 0 |
 | Needham | oleeo | ✅ | 0 |
@@ -230,51 +215,51 @@ _Updated 2026-12-14 05:34 UTC · watching 85 sources · ⚠️ 49 failing: Morga
 | H.C. Wainwright | page | ✅ | 0 |
 | Ladenburg Thalmann | page | ✅ | 0 |
 | Oppenheimer | page | ✅ | 0 |
-| BlackRock | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Vanguard | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 13 |
-| Fidelity | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Capital Group | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| T. Rowe Price | workday | ⚠️ failing (66 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Wellington | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| PIMCO | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Invesco | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| BlackRock | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Vanguard | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 13 |
+| Fidelity | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Capital Group | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| T. Rowe Price | workday | ⚠️ failing (67 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Wellington | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| PIMCO | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Invesco | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
 | Franklin Templeton | phenom | ✅ | 0 |
-| AllianceBernstein | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Neuberger Berman | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Nuveen / TIAA | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
-| American Century | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
-| Dodge & Cox | workday | ⚠️ failing (68 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| AllianceBernstein | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Neuberger Berman | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Nuveen / TIAA | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| American Century | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| Dodge & Cox | workday | ⚠️ failing (69 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
 | Artisan Partners | greenhouse | ✅ | 0 |
 | Harris / Oakmark | greenhouse | ✅ | 0 |
 | AQR | greenhouse | ✅ | 0 |
 | Point72 | greenhouse | ✅ | 7 |
 | Millennium | eightfold | ✅ | 0 |
 | Schonfeld | greenhouse | ✅ | 0 |
-| Blackstone | workday | ⚠️ failing (66 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Blackstone (campus) | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Apollo | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Carlyle | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Bain Capital | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Blackstone | workday | ⚠️ failing (67 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Blackstone (campus) | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Apollo | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Carlyle | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Bain Capital | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | TPG / Angelo Gordon | greenhouse | ✅ | 0 |
-| Brookfield | workday | ⚠️ failing (66 runs): HTTP 429: Workday is refusing requests from this server right now | 2 |
-| Hamilton Lane | workday | ⚠️ failing (68 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Ares | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Blue Owl | workday | ⚠️ failing (64 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Oaktree | workday | ⚠️ failing (66 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Sixth Street | workday | ⚠️ failing (64 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Brookfield | workday | ⚠️ failing (67 runs): HTTP 429: Workday is refusing requests from this server right now | 2 |
+| Hamilton Lane | workday | ⚠️ failing (69 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Ares | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Blue Owl | workday | ⚠️ failing (65 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Oaktree | workday | ⚠️ failing (67 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Sixth Street | workday | ⚠️ failing (65 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | HPS | greenhouse | ✅ | 0 |
 | OHA (Oak Hill Advisors) | greenhouse | ✅ | 1 |
-| Antares | workday | ⚠️ failing (68 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Fortress | workday | ⚠️ failing (64 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Cerberus | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Antares | workday | ⚠️ failing (69 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Fortress | workday | ⚠️ failing (65 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Cerberus | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | Audax (Private Debt) | greenhouse | ✅ | 0 |
 | Marathon Asset Management | icims | ✅ | 0 |
 | TCW | icims | ✅ | 0 |
-| Barings | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| PGIM | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Guggenheim | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| First Eagle | workday | ⚠️ failing (63 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Voya | workday | ⚠️ failing (71 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| Barings | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| PGIM | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Guggenheim | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| First Eagle | workday | ⚠️ failing (64 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Voya | workday | ⚠️ failing (72 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
 
 ## Check by hand (no public feed)
 

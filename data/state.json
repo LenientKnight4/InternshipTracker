@@ -225,16 +225,6 @@
    "source": "Goldman Sachs",
    "why": "summer 2027, no sign sophomores can apply"
   },
-  "icims:https://careers-stifel.icims.com:10095": {
-   "ok": true,
-   "source": "Stifel / KBW",
-   "why": "no class year listed; check eligibility"
-  },
-  "icims:https://careers-stifel.icims.com:11510": {
-   "ok": false,
-   "source": "Stifel / KBW",
-   "why": "summer 2027, no sign sophomores can apply"
-  },
   "icims:https://careers-stifel.icims.com:11576": {
    "ok": true,
    "source": "Stifel / KBW",
@@ -351,6 +341,11 @@
    "why": "summer 2027, no sign sophomores can apply"
   },
   "tal:Jefferies:2066": {
+   "ok": false,
+   "source": "Jefferies",
+   "why": "summer 2027, no sign sophomores can apply"
+  },
+  "tal:Jefferies:2069": {
    "ok": false,
    "source": "Jefferies",
    "why": "summer 2027, no sign sophomores can apply"
@@ -1352,12 +1347,12 @@
    "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5280570007"
   },
   "gs:187871_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Houston, TX, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "low",
    "source": "Goldman Sachs",
@@ -1365,12 +1360,12 @@
    "url": "https://higher.gs.com/roles/187871"
   },
   "gs:189853_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Boston, MA, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "low",
    "source": "Goldman Sachs",
@@ -1378,12 +1373,12 @@
    "url": "https://higher.gs.com/roles/189853"
   },
   "gs:189854_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Boston, MA, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1391,12 +1386,12 @@
    "url": "https://higher.gs.com/roles/189854"
   },
   "gs:189855_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1404,12 +1399,12 @@
    "url": "https://higher.gs.com/roles/189855"
   },
   "gs:189858_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "West Palm Beach, FL, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "low",
    "source": "Goldman Sachs",
@@ -1417,12 +1412,12 @@
    "url": "https://higher.gs.com/roles/189858"
   },
   "gs:189859_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Chicago, IL, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1430,12 +1425,12 @@
    "url": "https://higher.gs.com/roles/189859"
   },
   "gs:189860_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Dallas, TX, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1443,12 +1438,12 @@
    "url": "https://higher.gs.com/roles/189860"
   },
   "gs:189861_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Dallas, TX, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1456,12 +1451,12 @@
    "url": "https://higher.gs.com/roles/189861"
   },
   "gs:189862_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Dallas, TX, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "low",
    "source": "Goldman Sachs",
@@ -1469,12 +1464,12 @@
    "url": "https://higher.gs.com/roles/189862"
   },
   "gs:189863_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Dallas, TX, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1482,12 +1477,12 @@
    "url": "https://higher.gs.com/roles/189863"
   },
   "gs:189864_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Houston, TX, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1495,12 +1490,12 @@
    "url": "https://higher.gs.com/roles/189864"
   },
   "gs:189865_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1508,12 +1503,12 @@
    "url": "https://higher.gs.com/roles/189865"
   },
   "gs:189866_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "San Francisco, CA, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "low",
    "source": "Goldman Sachs",
@@ -1521,12 +1516,12 @@
    "url": "https://higher.gs.com/roles/189866"
   },
   "gs:189867_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-12T09:23:36+00:00",
    "location": "Albany, NY, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1534,12 +1529,12 @@
    "url": "https://higher.gs.com/roles/189867"
   },
   "gs:189869_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Los Angeles, CA, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1547,12 +1542,12 @@
    "url": "https://higher.gs.com/roles/189869"
   },
   "gs:189870_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Miami, FL, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1560,12 +1555,12 @@
    "url": "https://higher.gs.com/roles/189870"
   },
   "gs:189871_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Dallas, TX, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1573,12 +1568,12 @@
    "url": "https://higher.gs.com/roles/189871"
   },
   "gs:189872_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Houston, TX, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "low",
    "source": "Goldman Sachs",
@@ -1586,12 +1581,12 @@
    "url": "https://higher.gs.com/roles/189872"
   },
   "gs:189873_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Houston, TX, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1599,12 +1594,12 @@
    "url": "https://higher.gs.com/roles/189873"
   },
   "gs:189875_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1612,12 +1607,12 @@
    "url": "https://higher.gs.com/roles/189875"
   },
   "gs:189876_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Newport Beach, CA, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1625,12 +1620,12 @@
    "url": "https://higher.gs.com/roles/189876"
   },
   "gs:189877_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Philadelphia, PA, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1638,12 +1633,12 @@
    "url": "https://higher.gs.com/roles/189877"
   },
   "gs:189879_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Atlanta, GA, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1651,12 +1646,12 @@
    "url": "https://higher.gs.com/roles/189879"
   },
   "gs:189880_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "San Francisco, CA, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1664,12 +1659,12 @@
    "url": "https://higher.gs.com/roles/189880"
   },
   "gs:189881_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Morristown, NJ, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1677,12 +1672,12 @@
    "url": "https://higher.gs.com/roles/189881"
   },
   "gs:189883_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Seattle, WA, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1690,12 +1685,12 @@
    "url": "https://higher.gs.com/roles/189883"
   },
   "gs:189884_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Pittsburgh, PA, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1703,12 +1698,12 @@
    "url": "https://higher.gs.com/roles/189884"
   },
   "gs:189885_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "San Francisco, CA, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "low",
    "source": "Goldman Sachs",
@@ -1716,12 +1711,12 @@
    "url": "https://higher.gs.com/roles/189885"
   },
   "gs:189886_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Washington, DC, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1729,12 +1724,12 @@
    "url": "https://higher.gs.com/roles/189886"
   },
   "gs:189887_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Detroit, MI, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1742,12 +1737,12 @@
    "url": "https://higher.gs.com/roles/189887"
   },
   "gs:189888_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Dallas, TX, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "low",
    "source": "Goldman Sachs",
@@ -1755,12 +1750,12 @@
    "url": "https://higher.gs.com/roles/189888"
   },
   "gs:189889_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "West Palm Beach, FL, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1768,12 +1763,12 @@
    "url": "https://higher.gs.com/roles/189889"
   },
   "gs:189891_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Chicago, IL, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "low",
    "source": "Goldman Sachs",
@@ -1781,12 +1776,12 @@
    "url": "https://higher.gs.com/roles/189891"
   },
   "gs:189892_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1794,12 +1789,12 @@
    "url": "https://higher.gs.com/roles/189892"
   },
   "gs:189893_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1807,12 +1802,12 @@
    "url": "https://higher.gs.com/roles/189893"
   },
   "gs:189894_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Los Angeles, CA, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "low",
    "source": "Goldman Sachs",
@@ -1820,12 +1815,12 @@
    "url": "https://higher.gs.com/roles/189894"
   },
   "gs:189895_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Atlanta, GA, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1833,12 +1828,12 @@
    "url": "https://higher.gs.com/roles/189895"
   },
   "gs:189896_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "low",
    "source": "Goldman Sachs",
@@ -1846,12 +1841,12 @@
    "url": "https://higher.gs.com/roles/189896"
   },
   "gs:189897_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1859,12 +1854,12 @@
    "url": "https://higher.gs.com/roles/189897"
   },
   "gs:189899_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1872,12 +1867,12 @@
    "url": "https://higher.gs.com/roles/189899"
   },
   "gs:189900_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1885,12 +1880,12 @@
    "url": "https://higher.gs.com/roles/189900"
   },
   "gs:189902_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1898,12 +1893,12 @@
    "url": "https://higher.gs.com/roles/189902"
   },
   "gs:189903_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "low",
    "source": "Goldman Sachs",
@@ -1911,12 +1906,12 @@
    "url": "https://higher.gs.com/roles/189903"
   },
   "gs:189905_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1924,12 +1919,12 @@
    "url": "https://higher.gs.com/roles/189905"
   },
   "gs:189907_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Dallas, TX, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1937,12 +1932,12 @@
    "url": "https://higher.gs.com/roles/189907"
   },
   "gs:189909_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Dallas, TX, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1950,12 +1945,12 @@
    "url": "https://higher.gs.com/roles/189909"
   },
   "gs:189911_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "West Palm Beach, FL, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1963,12 +1958,12 @@
    "url": "https://higher.gs.com/roles/189911"
   },
   "gs:189913_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Salt Lake City, UT, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1976,12 +1971,12 @@
    "url": "https://higher.gs.com/roles/189913"
   },
   "gs:189915_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Norwalk, CT, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -1989,12 +1984,12 @@
    "url": "https://higher.gs.com/roles/189915"
   },
   "gs:189917_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "West Palm Beach, FL, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -2002,12 +1997,12 @@
    "url": "https://higher.gs.com/roles/189917"
   },
   "gs:189919_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -2015,12 +2010,12 @@
    "url": "https://higher.gs.com/roles/189919"
   },
   "gs:189920_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -2028,12 +2023,12 @@
    "url": "https://higher.gs.com/roles/189920"
   },
   "gs:189924_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Deerfield, IL, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -2041,12 +2036,12 @@
    "url": "https://higher.gs.com/roles/189924"
   },
   "gs:189925_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -2054,12 +2049,12 @@
    "url": "https://higher.gs.com/roles/189925"
   },
   "gs:190022_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-08T07:33:37+00:00",
    "location": "Auckland, New Zealand",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "low",
    "source": "Goldman Sachs",
@@ -2067,12 +2062,12 @@
    "url": "https://higher.gs.com/roles/190022"
   },
   "gs:190028_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-08T07:33:37+00:00",
    "location": "Perth, WA, Australia",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "low",
    "source": "Goldman Sachs",
@@ -2080,12 +2075,12 @@
    "url": "https://higher.gs.com/roles/190028"
   },
   "gs:190517_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Boston, MA, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -2093,12 +2088,12 @@
    "url": "https://higher.gs.com/roles/190517"
   },
   "gs:190518_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -2106,12 +2101,12 @@
    "url": "https://higher.gs.com/roles/190518"
   },
   "gs:190520_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Salt Lake City, UT, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -2119,12 +2114,12 @@
    "url": "https://higher.gs.com/roles/190520"
   },
   "gs:190521_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-12T09:23:36+00:00",
    "location": "Albany, NY, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -2132,12 +2127,12 @@
    "url": "https://higher.gs.com/roles/190521"
   },
   "gs:190526_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Wilmington, DE, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -2145,12 +2140,12 @@
    "url": "https://higher.gs.com/roles/190526"
   },
   "gs:190608_GS_CAMPUS": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Chicago, IL, United States",
-   "open": true,
+   "open": false,
    "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
@@ -2158,12 +2153,12 @@
    "url": "https://higher.gs.com/roles/190608"
   },
   "icims:https://careers-stifel.icims.com:10095": {
-   "closed": null,
+   "closed": "2026-12-14T23:18:25+00:00",
    "firm": "Stifel / KBW",
    "fit": "no class year listed; check eligibility",
    "found": "2026-11-19T01:26:12+00:00",
    "location": "",
-   "open": true,
+   "open": false,
    "posted": "",
    "priority": "low",
    "source": "Stifel / KBW",
@@ -3859,31 +3854,31 @@
   "AllianceBernstein": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "American Century": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "Antares": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 68,
+   "failures": 69,
    "seeded": true
   },
   "Apollo": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "Ares": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "Artisan Partners": {
@@ -3907,7 +3902,7 @@
   "BMO": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "BNY": {
@@ -3931,13 +3926,13 @@
   "Bain Capital": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "Baird": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "Bank of America": {
@@ -3949,43 +3944,43 @@
   "Barclays": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "Barings": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "BlackRock": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "Blackstone": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 66,
+   "failures": 67,
    "seeded": true
   },
   "Blackstone (campus)": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "Blue Owl": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 64,
+   "failures": 65,
    "seeded": true
   },
   "Brookfield": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 66,
+   "failures": 67,
    "seeded": true
   },
   "Canaccord Genuity": {
@@ -3997,25 +3992,25 @@
   "Capital Group": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "Carlyle": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "Cerberus": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "Citi": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "Citizens JMP": {
@@ -4033,13 +4028,13 @@
   "Deutsche Bank": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "Dodge & Cox": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 68,
+   "failures": 69,
    "seeded": true
   },
   "Evercore": {
@@ -4051,19 +4046,19 @@
   "Fidelity": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "First Eagle": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 63,
+   "failures": 64,
    "seeded": true
   },
   "Fortress": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 64,
+   "failures": 65,
    "seeded": true
   },
   "Franklin Templeton": {
@@ -4081,7 +4076,7 @@
   "Guggenheim": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "H.C. Wainwright": {
@@ -4099,7 +4094,7 @@
   "Hamilton Lane": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 68,
+   "failures": 69,
    "seeded": true
   },
   "Harris / Oakmark": {
@@ -4111,7 +4106,7 @@
   "Invesco": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "JPMorgan": {
@@ -4159,19 +4154,19 @@
   "Mizuho": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 44,
+   "failures": 45,
    "seeded": true
   },
   "Morgan Stanley": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 20,
+   "failures": 21,
    "seeded": true
   },
   "Morningstar": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 44,
+   "failures": 45,
    "seeded": true
   },
   "Needham": {
@@ -4183,7 +4178,7 @@
   "Neuberger Berman": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "Nomura": {
@@ -4195,19 +4190,19 @@
   "Northern Trust": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 44,
+   "failures": 45,
    "seeded": true
   },
   "Northland Capital Markets": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 62,
+   "failures": 63,
    "seeded": false
   },
   "Nuveen / TIAA": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "OHA (Oak Hill Advisors)": {
@@ -4219,7 +4214,7 @@
   "Oaktree": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 66,
+   "failures": 67,
    "seeded": true
   },
   "Oppenheimer": {
@@ -4231,19 +4226,19 @@
   "PGIM": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "PIMCO": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "Piper Sandler": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 62,
+   "failures": 63,
    "seeded": false
   },
   "Point72": {
@@ -4255,13 +4250,13 @@
   "RBC": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "Raymond James": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 44,
+   "failures": 45,
    "seeded": true
   },
   "Roth Capital": {
@@ -4279,13 +4274,13 @@
   "Sixth Street": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 64,
+   "failures": 65,
    "seeded": true
   },
   "State Street": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "Stifel / KBW": {
@@ -4297,7 +4292,7 @@
   "T. Rowe Price": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 66,
+   "failures": 67,
    "seeded": true
   },
   "TCW": {
@@ -4309,7 +4304,7 @@
   "TD": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "TPG / Angelo Gordon": {
@@ -4321,31 +4316,31 @@
   "Truist": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 44,
+   "failures": 45,
    "seeded": true
   },
   "Vanguard": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "Voya": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "Wellington": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "Wells Fargo": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 26,
+   "failures": 27,
    "seeded": true
   },
   "William Blair": {
