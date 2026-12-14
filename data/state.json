@@ -80,11 +80,6 @@
    "source": "Schonfeld",
    "why": "summer 2027, no sign sophomores can apply"
   },
-  "gh:tpgcareers:8036208003": {
-   "ok": true,
-   "source": "TPG / Angelo Gordon",
-   "why": "no class year listed; check eligibility"
-  },
   "gs:155539_GS_CAMPUS": {
    "ok": false,
    "source": "Goldman Sachs",
@@ -316,6 +311,11 @@
    "why": "summer 2027, no sign sophomores can apply"
   },
   "oracle:jpmc.fa.oraclecloud.com:210811409": {
+   "ok": true,
+   "source": "JPMorgan",
+   "why": "open to class of 2029"
+  },
+  "oracle:jpmc.fa.oraclecloud.com:210812023": {
    "ok": true,
    "source": "JPMorgan",
    "why": "open to class of 2029"
@@ -1222,12 +1222,12 @@
    "url": "https://job-boards.greenhouse.io/tpgcareers/jobs/8036092003"
   },
   "gh:tpgcareers:8036208003": {
-   "closed": null,
+   "closed": "2026-12-14T05:34:41+00:00",
    "firm": "TPG / Angelo Gordon",
    "fit": "no class year listed; check eligibility",
    "found": "2026-11-04T22:44:56+00:00",
    "location": "Remote",
-   "open": true,
+   "open": false,
    "posted": "2026-10-19",
    "priority": "low",
    "source": "TPG / Angelo Gordon",
@@ -1351,6 +1351,175 @@
    "title": "2028 Investment Banking Summer Analyst, Enterprise Value Debt Advisory",
    "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5280570007"
   },
+  "gs:187871_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Houston, TX, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "low",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Houston | Insight Day | Summer Analyst",
+   "url": "https://higher.gs.com/roles/187871"
+  },
+  "gs:189853_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Boston, MA, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "low",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Boston | FICC and Equities, Sales and Trading | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189853"
+  },
+  "gs:189854_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Boston, MA, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Boston | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189854"
+  },
+  "gs:189855_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "New York, NY, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | New York | Asset & Wealth Management, Alternatives Client Strategies | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189855"
+  },
+  "gs:189858_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "West Palm Beach, FL, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "low",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | West Palm Beach | FICC and Equities, Sales and Trading | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189858"
+  },
+  "gs:189859_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Chicago, IL, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Chicago | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189859"
+  },
+  "gs:189860_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Dallas, TX, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Dallas Metro Area | Asset & Wealth Management, Alternatives Investing | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189860"
+  },
+  "gs:189861_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Dallas, TX, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Dallas Metro Area | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189861"
+  },
+  "gs:189862_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Dallas, TX, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "low",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Dallas | FICC and Equities, Sales and Trading | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189862"
+  },
+  "gs:189863_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Dallas, TX, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Dallas Metro Area | Asset & Wealth Management, Business Enablement & Strategy | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189863"
+  },
+  "gs:189864_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Houston, TX, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Houston | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189864"
+  },
+  "gs:189865_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "New York, NY, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | New York | Asset & Wealth Management, Business Enablement & Strategy | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189865"
+  },
+  "gs:189866_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "San Francisco, CA, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "low",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | San Francisco | FICC and Equities, Sales and Trading | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189866"
+  },
   "gs:189867_GS_CAMPUS": {
    "closed": null,
    "firm": "Goldman Sachs",
@@ -1358,37 +1527,596 @@
    "found": "2026-12-12T09:23:36+00:00",
    "location": "Albany, NY, United States",
    "open": true,
-   "posted": "2026-12-12",
+   "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Albany | Asset & Wealth Management, Financial Planning | Summer Analyst",
    "url": "https://higher.gs.com/roles/189867"
   },
+  "gs:189869_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Los Angeles, CA, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Los Angeles | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189869"
+  },
+  "gs:189870_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Miami, FL, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Miami | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189870"
+  },
+  "gs:189871_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Dallas, TX, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Dallas Metro Area | Asset & Wealth Management, Financial Planning | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189871"
+  },
+  "gs:189872_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Houston, TX, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "low",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Houston | FICC and Equities, Sales and Trading | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189872"
+  },
+  "gs:189873_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Houston, TX, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Houston | Asset & Wealth Management, Financial Planning | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189873"
+  },
+  "gs:189875_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "New York, NY, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | New York | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189875"
+  },
+  "gs:189876_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Newport Beach, CA, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Newport Beach | Asset & Wealth Management, Financial Planning | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189876"
+  },
+  "gs:189877_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Philadelphia, PA, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Philadelphia | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189877"
+  },
+  "gs:189879_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Atlanta, GA, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Atlanta | Asset & Wealth Management, Financial Planning | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189879"
+  },
+  "gs:189880_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "San Francisco, CA, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | San Francisco | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189880"
+  },
+  "gs:189881_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Morristown, NJ, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Morristown | Asset & Wealth Management, Financial Planning | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189881"
+  },
+  "gs:189883_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Seattle, WA, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Seattle | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189883"
+  },
+  "gs:189884_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Pittsburgh, PA, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Pittsburgh | Asset & Wealth Management, Financial Planning | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189884"
+  },
+  "gs:189885_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "San Francisco, CA, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "low",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | San Francisco | Investment Banking | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189885"
+  },
+  "gs:189886_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Washington, DC, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Washington D.C. | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189886"
+  },
+  "gs:189887_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Detroit, MI, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Detroit | Asset & Wealth Management, Financial Planning | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189887"
+  },
+  "gs:189888_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Dallas, TX, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "low",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Dallas | Investment Banking, Classic | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189888"
+  },
+  "gs:189889_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "West Palm Beach, FL, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | West Palm Beach | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189889"
+  },
+  "gs:189891_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Chicago, IL, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "low",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Chicago | Investment Banking, Classic | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189891"
+  },
+  "gs:189892_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "New York, NY, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | New York | Asset & Wealth Management, Public Markets & Investing | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189892"
+  },
+  "gs:189893_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "New York, NY, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | New York | Asset & Wealth Management, Quantitative Investing & Solutions | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189893"
+  },
+  "gs:189894_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Los Angeles, CA, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "low",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Los Angeles | Investment Banking | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189894"
+  },
+  "gs:189895_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Atlanta, GA, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Atlanta | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189895"
+  },
+  "gs:189896_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "New York, NY, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "low",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | New York | FICC and Equities, Sales and Trading | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189896"
+  },
+  "gs:189897_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "New York, NY, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | New York | Investment Banking, Capital Solutions Group | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189897"
+  },
+  "gs:189899_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "New York, NY, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | New York | Asset & Wealth Management, Alternatives Investing | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189899"
+  },
+  "gs:189900_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "New York, NY, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | New York | Investment Banking, Capital Solutions Group, Emerging Markets LatAm | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189900"
+  },
+  "gs:189902_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "New York, NY, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | New York | Asset & Wealth Management, Client Solutions (Sales) | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189902"
+  },
+  "gs:189903_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "New York, NY, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "low",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | New York | Investment Banking,  Classic | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189903"
+  },
+  "gs:189905_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "New York, NY, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | New York | Asset & Wealth Management, Portfolio Management | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189905"
+  },
+  "gs:189907_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Dallas, TX, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Dallas Metro Area | Asset & Wealth Management, Portfolio Management | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189907"
+  },
+  "gs:189909_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Dallas, TX, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Dallas Metro Area | Asset & Wealth Management, Public Markets & Investing | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189909"
+  },
+  "gs:189911_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "West Palm Beach, FL, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | West Palm Beach | Asset & Wealth Management, Public Markets & Investing | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189911"
+  },
+  "gs:189913_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Salt Lake City, UT, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Salt Lake City | Asset & Wealth Management, Public Markets & Investing | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189913"
+  },
+  "gs:189915_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Norwalk, CT, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Norwalk, CT, United States | Asset & Wealth Management, Public Markets & Investing | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189915"
+  },
+  "gs:189917_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "West Palm Beach, FL, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | West Palm Beach, FL, United States | Asset & Wealth Management, Alternatives Investing | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189917"
+  },
+  "gs:189919_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "New York, NY, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | New York | Global Investment Research Division, Equity Research | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189919"
+  },
+  "gs:189920_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "New York, NY, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | New York | Global Investment Research Division, Macro Research | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189920"
+  },
+  "gs:189924_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Deerfield, IL, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Deerfield | Asset & Wealth Management, Financial Planning | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189924"
+  },
+  "gs:189925_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "New York, NY, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | New York | Asset & Wealth Management, Marketing | Summer Analyst",
+   "url": "https://higher.gs.com/roles/189925"
+  },
   "gs:190022_GS_CAMPUS": {
-   "closed": "2026-12-09T18:49:03+00:00",
+   "closed": null,
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-08T07:33:37+00:00",
    "location": "Auckland, New Zealand",
-   "open": false,
-   "posted": "2026-12-09",
+   "open": true,
+   "posted": "2026-12-14",
    "priority": "low",
    "source": "Goldman Sachs",
    "title": "2028 | APEJ | Auckland | Global Advisory & Markets, Investment Banking  | Summer Analyst",
    "url": "https://higher.gs.com/roles/190022"
   },
   "gs:190028_GS_CAMPUS": {
-   "closed": "2026-12-09T18:49:03+00:00",
+   "closed": null,
    "firm": "Goldman Sachs",
    "fit": "summer 2028 (after junior year)",
    "found": "2026-12-08T07:33:37+00:00",
    "location": "Perth, WA, Australia",
-   "open": false,
-   "posted": "2026-12-09",
+   "open": true,
+   "posted": "2026-12-14",
    "priority": "low",
    "source": "Goldman Sachs",
    "title": "2028 | APEJ | Perth | Global Advisory & Markets, Corporate Advisory  | Summer Analyst",
    "url": "https://higher.gs.com/roles/190028"
+  },
+  "gs:190517_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Boston, MA, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Boston | Asset & Wealth Management, Financial Planning | Summer Analyst",
+   "url": "https://higher.gs.com/roles/190517"
+  },
+  "gs:190518_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "New York, NY, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | New York | Asset & Wealth Management, Financial Planning | Summer Analyst",
+   "url": "https://higher.gs.com/roles/190518"
+  },
+  "gs:190520_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Salt Lake City, UT, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Salt Lake City | Asset & Wealth Management, Alternatives Client Strategies | Summer Analyst",
+   "url": "https://higher.gs.com/roles/190520"
   },
   "gs:190521_GS_CAMPUS": {
    "closed": null,
@@ -1397,11 +2125,37 @@
    "found": "2026-12-12T09:23:36+00:00",
    "location": "Albany, NY, United States",
    "open": true,
-   "posted": "2026-12-12",
+   "posted": "2026-12-14",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Albany | Asset & Wealth Management, Tax & Trust Services | Summer Analyst",
    "url": "https://higher.gs.com/roles/190521"
+  },
+  "gs:190526_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Wilmington, DE, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Wilmington | Asset & Wealth Management, Tax & Trust Services | Summer Analyst",
+   "url": "https://higher.gs.com/roles/190526"
+  },
+  "gs:190608_GS_CAMPUS": {
+   "closed": null,
+   "firm": "Goldman Sachs",
+   "fit": "summer 2028 (after junior year)",
+   "found": "2026-12-14T05:34:41+00:00",
+   "location": "Chicago, IL, United States",
+   "open": true,
+   "posted": "2026-12-14",
+   "priority": "high",
+   "source": "Goldman Sachs",
+   "title": "2028 | Americas | Chicago | Asset & Wealth Management, Client Solutions (Sales) | Summer Analyst",
+   "url": "https://higher.gs.com/roles/190608"
   },
   "icims:https://careers-stifel.icims.com:10095": {
    "closed": null,
@@ -1911,13 +2665,13 @@
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811859"
   },
   "oracle:jpmc.fa.oraclecloud.com:210812023": {
-   "closed": "2026-12-11T01:56:16+00:00",
+   "closed": null,
    "firm": "JPMorgan",
    "fit": "open to class of 2029",
    "found": "2026-12-03T18:44:46+00:00",
    "location": "Jersey City, NJ, United States; Columbus, OH, United States; Chicago, IL, United States",
-   "open": false,
-   "posted": "2026-12-03",
+   "open": true,
+   "posted": "2026-12-13",
    "priority": "low",
    "source": "JPMorgan",
    "title": "2027 Corporate Tax Internship - Emerging Talent Program",
@@ -3105,31 +3859,31 @@
   "AllianceBernstein": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "American Century": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "Antares": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 67,
+   "failures": 68,
    "seeded": true
   },
   "Apollo": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "Ares": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "Artisan Partners": {
@@ -3153,7 +3907,7 @@
   "BMO": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "BNY": {
@@ -3177,13 +3931,13 @@
   "Bain Capital": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "Baird": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "Bank of America": {
@@ -3195,43 +3949,43 @@
   "Barclays": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "Barings": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "BlackRock": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "Blackstone": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 65,
+   "failures": 66,
    "seeded": true
   },
   "Blackstone (campus)": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "Blue Owl": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 63,
+   "failures": 64,
    "seeded": true
   },
   "Brookfield": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 65,
+   "failures": 66,
    "seeded": true
   },
   "Canaccord Genuity": {
@@ -3243,25 +3997,25 @@
   "Capital Group": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "Carlyle": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "Cerberus": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "Citi": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "Citizens JMP": {
@@ -3279,13 +4033,13 @@
   "Deutsche Bank": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "Dodge & Cox": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 67,
+   "failures": 68,
    "seeded": true
   },
   "Evercore": {
@@ -3297,19 +4051,19 @@
   "Fidelity": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "First Eagle": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 62,
+   "failures": 63,
    "seeded": true
   },
   "Fortress": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 63,
+   "failures": 64,
    "seeded": true
   },
   "Franklin Templeton": {
@@ -3327,7 +4081,7 @@
   "Guggenheim": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "H.C. Wainwright": {
@@ -3345,7 +4099,7 @@
   "Hamilton Lane": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 67,
+   "failures": 68,
    "seeded": true
   },
   "Harris / Oakmark": {
@@ -3357,7 +4111,7 @@
   "Invesco": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "JPMorgan": {
@@ -3405,19 +4159,19 @@
   "Mizuho": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 43,
+   "failures": 44,
    "seeded": true
   },
   "Morgan Stanley": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 19,
+   "failures": 20,
    "seeded": true
   },
   "Morningstar": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 43,
+   "failures": 44,
    "seeded": true
   },
   "Needham": {
@@ -3429,7 +4183,7 @@
   "Neuberger Berman": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "Nomura": {
@@ -3441,19 +4195,19 @@
   "Northern Trust": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 43,
+   "failures": 44,
    "seeded": true
   },
   "Northland Capital Markets": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 61,
+   "failures": 62,
    "seeded": false
   },
   "Nuveen / TIAA": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "OHA (Oak Hill Advisors)": {
@@ -3465,7 +4219,7 @@
   "Oaktree": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 65,
+   "failures": 66,
    "seeded": true
   },
   "Oppenheimer": {
@@ -3477,19 +4231,19 @@
   "PGIM": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "PIMCO": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "Piper Sandler": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 61,
+   "failures": 62,
    "seeded": false
   },
   "Point72": {
@@ -3501,13 +4255,13 @@
   "RBC": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "Raymond James": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 43,
+   "failures": 44,
    "seeded": true
   },
   "Roth Capital": {
@@ -3525,13 +4279,13 @@
   "Sixth Street": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 63,
+   "failures": 64,
    "seeded": true
   },
   "State Street": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "Stifel / KBW": {
@@ -3543,7 +4297,7 @@
   "T. Rowe Price": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 65,
+   "failures": 66,
    "seeded": true
   },
   "TCW": {
@@ -3555,7 +4309,7 @@
   "TD": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "TPG / Angelo Gordon": {
@@ -3567,31 +4321,31 @@
   "Truist": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 43,
+   "failures": 44,
    "seeded": true
   },
   "Vanguard": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "Voya": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "Wellington": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 70,
+   "failures": 71,
    "seeded": true
   },
   "Wells Fargo": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 25,
+   "failures": 26,
    "seeded": true
   },
   "William Blair": {
@@ -3608,8 +4362,8 @@
   }
  },
  "week": {
-  "high": 2,
-  "low": 0,
+  "high": 48,
+  "low": 12,
   "medium": 0
  }
 }
