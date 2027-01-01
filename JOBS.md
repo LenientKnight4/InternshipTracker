@@ -1,6 +1,6 @@
 # Internship tracker
 
-_Updated 2027-01-01 12:35 UTC · watching 85 sources · ⚠️ 52 failing: Morgan Stanley, Citi, Wells Fargo, Barclays, Deutsche Bank, State Street, Northern Trust, RBC, BMO, TD, Mizuho, Baird, Raymond James, Stifel / KBW, Truist, Morningstar, Piper Sandler, Northland Capital Markets, BlackRock, Vanguard, Fidelity, Capital Group, T. Rowe Price, Wellington, PIMCO, Invesco, AllianceBernstein, Neuberger Berman, Nuveen / TIAA, American Century, Dodge & Cox, Blackstone, Blackstone (campus), Apollo, Carlyle, Bain Capital, Brookfield, Hamilton Lane, Ares, Blue Owl, Oaktree, Sixth Street, Antares, Fortress, Cerberus, Marathon Asset Management, TCW, Barings, PGIM, Guggenheim, First Eagle, Voya_
+_Updated 2027-01-01 20:26 UTC · watching 85 sources · ⚠️ 52 failing: Morgan Stanley, Citi, Wells Fargo, Barclays, Deutsche Bank, State Street, Northern Trust, RBC, BMO, TD, Mizuho, Baird, Raymond James, Stifel / KBW, Truist, Morningstar, Piper Sandler, Northland Capital Markets, BlackRock, Vanguard, Fidelity, Capital Group, T. Rowe Price, Wellington, PIMCO, Invesco, AllianceBernstein, Neuberger Berman, Nuveen / TIAA, American Century, Dodge & Cox, Blackstone, Blackstone (campus), Apollo, Carlyle, Bain Capital, Brookfield, Hamilton Lane, Ares, Blue Owl, Oaktree, Sixth Street, Antares, Fortress, Cerberus, Marathon Asset Management, TCW, Barings, PGIM, Guggenheim, First Eagle, Voya_
 
 ## 🎯 AM / ER / credit internships — open now (57)
 
@@ -81,13 +81,13 @@ _Updated 2027-01-01 12:35 UTC · watching 85 sources · ⚠️ 52 failing: Morga
 
 | Found | Firm | Role | Location | Who can apply |
 |---|---|---|---|---|
+| 2027-01-01 | Goldman Sachs | [2028 \| Americas \| New York City Area \| Executive Office, Investor Relations \| Summer Analyst](https://higher.gs.com/roles/191646) | New York, NY, United States | summer 2028 (after junior year) |
 | 2027-01-01 | Goldman Sachs | [2028 \| Americas \| New York City Area \| Executive Office, Firmwide Strategy \| Summer Analyst](https://higher.gs.com/roles/191647) | New York, NY, United States | summer 2028 (after junior year) |
 | 2027-01-01 | Goldman Sachs | [2028 \| Americas \| New York City Area \| Executive Office, Goldman Sachs Global Institute \| Summer Analyst](https://higher.gs.com/roles/191648) | New York, NY, United States | summer 2028 (after junior year) |
-| 2027-01-01 | Goldman Sachs | [2028 \| Americas \| New York City Area \| Executive Office, Investor Relations \| Summer Analyst](https://higher.gs.com/roles/191646) | New York, NY, United States | summer 2028 (after junior year) |
-| 2027-01-01 | Nomura | [2028 Investment Banking Summer Analyst Program - San Francisco](https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1585-2028-Investment-Banking-Summer-Analyst-Program-San-Francisco/en-GB) |  | summer 2028 (after junior year) |
-| 2027-01-01 | Nomura | [2028 Sales & Trading Summer Analyst – Instinet](https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1588-2028-Sales-Trading-Summer-Analyst-Instinet/en-GB) |  | summer 2028 (after junior year) |
 | 2027-01-01 | Nomura | [2028 Global Markets Summer Analyst Program](https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1584-2028-Global-Markets-Summer-Analyst-Program/en-GB) |  | summer 2028 (after junior year) |
+| 2027-01-01 | Nomura | [2028 Investment Banking Summer Analyst Program - San Francisco](https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1585-2028-Investment-Banking-Summer-Analyst-Program-San-Francisco/en-GB) |  | summer 2028 (after junior year) |
 | 2027-01-01 | Nomura | [2028 Investment Banking Summer Analyst Program - New York](https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1586-2028-Investment-Banking-Summer-Analyst-Program-New-York/en-GB) |  | summer 2028 (after junior year) |
+| 2027-01-01 | Nomura | [2028 Sales & Trading Summer Analyst – Instinet](https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1588-2028-Sales-Trading-Summer-Analyst-Instinet/en-GB) |  | summer 2028 (after junior year) |
 | 2027-01-01 | Bank of America | [Global Capital Markets Summer Analyst Program- 2028](https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/15273-Global-Capital-Markets-Summer-Analyst-Program-2028/en-GB) |  | summer 2028 (after junior year) |
 | 2027-01-01 | Bank of America | [Latin America Investment Banking Summer Analyst Program - 2028](https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/15300-Latin-America-Investment-Banking-Summer-Analyst-Program-2028/en-GB) |  | summer 2028 (after junior year) |
 | 2027-01-01 | Bank of America | [Global Investment Banking Summer Analyst Program -  2028](https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/15301-Global-Investment-Banking-Summer-Analyst-Program-2028/en-GB) |  | summer 2028 (after junior year) |
@@ -203,31 +203,31 @@ _Updated 2027-01-01 12:35 UTC · watching 85 sources · ⚠️ 52 failing: Morga
 |---|---|---|---|
 | Goldman Sachs | goldman | ✅ | 61 |
 | JPMorgan | oracle | ✅ | 3 |
-| Morgan Stanley | workday | ⚠️ failing (11 runs): HTTP 429: Workday is refusing requests from this server right now | 3 |
+| Morgan Stanley | workday | ⚠️ failing (12 runs): HTTP 429: Workday is refusing requests from this server right now | 3 |
 | Bank of America | oleeo | ✅ | 14 |
-| Citi | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Wells Fargo | workday | ⚠️ failing (95 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
-| Barclays | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Deutsche Bank | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Citi | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Wells Fargo | workday | ⚠️ failing (96 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| Barclays | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Deutsche Bank | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | BNY | oracle | ✅ | 0 |
-| State Street | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
-| Northern Trust | workday | ⚠️ failing (113 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| RBC | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 6 |
-| BMO | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| TD | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
-| Mizuho | workday | ⚠️ failing (113 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| State Street | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| Northern Trust | workday | ⚠️ failing (114 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| RBC | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 6 |
+| BMO | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| TD | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| Mizuho | workday | ⚠️ failing (114 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | Nomura | oleeo | ✅ | 4 |
 | Jefferies | oleeo | ✅ | 0 |
 | Evercore | oleeo | ✅ | 0 |
 | Lazard | oracle | ✅ | 11 |
 | William Blair | greenhouse | ✅ | 9 |
-| Baird | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
-| Raymond James | workday | ⚠️ failing (113 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Stifel / KBW | icims | ⚠️ failing (62 runs): ConnectionError: HTTPSConnectionPool(host='careers-stifel.icims.com', port=443): | 18 |
-| Truist | workday | ⚠️ failing (113 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Morningstar | workday | ⚠️ failing (113 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Piper Sandler | workday | ⚠️ failing (131 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Northland Capital Markets | workday | ⚠️ failing (131 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Baird | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| Raymond James | workday | ⚠️ failing (114 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Stifel / KBW | icims | ⚠️ failing (63 runs): ConnectionError: HTTPSConnectionPool(host='careers-stifel.icims.com', port=443): | 18 |
+| Truist | workday | ⚠️ failing (114 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Morningstar | workday | ⚠️ failing (114 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Piper Sandler | workday | ⚠️ failing (132 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Northland Capital Markets | workday | ⚠️ failing (132 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | Citizens JMP | oracle | ✅ | 0 |
 | B. Riley | smartrecruiters | ✅ | 0 |
 | Needham | oleeo | ✅ | 0 |
@@ -241,51 +241,51 @@ _Updated 2027-01-01 12:35 UTC · watching 85 sources · ⚠️ 52 failing: Morga
 | H.C. Wainwright | page | ✅ | 0 |
 | Ladenburg Thalmann | page | ✅ | 0 |
 | Oppenheimer | page | ✅ | 0 |
-| BlackRock | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Vanguard | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 13 |
-| Fidelity | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Capital Group | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| T. Rowe Price | workday | ⚠️ failing (135 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Wellington | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| PIMCO | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Invesco | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| BlackRock | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Vanguard | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 13 |
+| Fidelity | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Capital Group | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| T. Rowe Price | workday | ⚠️ failing (136 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Wellington | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| PIMCO | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Invesco | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
 | Franklin Templeton | phenom | ✅ | 0 |
-| AllianceBernstein | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Neuberger Berman | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Nuveen / TIAA | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
-| American Century | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
-| Dodge & Cox | workday | ⚠️ failing (137 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| AllianceBernstein | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Neuberger Berman | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Nuveen / TIAA | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| American Century | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| Dodge & Cox | workday | ⚠️ failing (138 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
 | Artisan Partners | greenhouse | ✅ | 0 |
 | Harris / Oakmark | greenhouse | ✅ | 0 |
 | AQR | greenhouse | ✅ | 0 |
 | Point72 | greenhouse | ✅ | 5 |
 | Millennium | eightfold | ✅ | 0 |
 | Schonfeld | greenhouse | ✅ | 0 |
-| Blackstone | workday | ⚠️ failing (135 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Blackstone (campus) | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Apollo | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Carlyle | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Bain Capital | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Blackstone | workday | ⚠️ failing (136 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Blackstone (campus) | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Apollo | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Carlyle | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Bain Capital | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | TPG / Angelo Gordon | greenhouse | ✅ | 0 |
-| Brookfield | workday | ⚠️ failing (135 runs): HTTP 429: Workday is refusing requests from this server right now | 2 |
-| Hamilton Lane | workday | ⚠️ failing (137 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Ares | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Blue Owl | workday | ⚠️ failing (133 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Oaktree | workday | ⚠️ failing (135 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Sixth Street | workday | ⚠️ failing (133 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Brookfield | workday | ⚠️ failing (136 runs): HTTP 429: Workday is refusing requests from this server right now | 2 |
+| Hamilton Lane | workday | ⚠️ failing (138 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Ares | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Blue Owl | workday | ⚠️ failing (134 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Oaktree | workday | ⚠️ failing (136 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Sixth Street | workday | ⚠️ failing (134 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | HPS | greenhouse | ✅ | 0 |
 | OHA (Oak Hill Advisors) | greenhouse | ✅ | 0 |
-| Antares | workday | ⚠️ failing (137 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Fortress | workday | ⚠️ failing (133 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Cerberus | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Antares | workday | ⚠️ failing (138 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Fortress | workday | ⚠️ failing (134 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Cerberus | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | Audax (Private Debt) | greenhouse | ✅ | 0 |
-| Marathon Asset Management | icims | ⚠️ failing (62 runs): ConnectionError: HTTPSConnectionPool(host='careers-marathonfund.icims.com', port | 0 |
-| TCW | icims | ⚠️ failing (62 runs): ConnectionError: HTTPSConnectionPool(host='careers-tcw.icims.com', port=443): Ma | 0 |
-| Barings | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| PGIM | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Guggenheim | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| First Eagle | workday | ⚠️ failing (132 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Voya | workday | ⚠️ failing (140 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| Marathon Asset Management | icims | ⚠️ failing (63 runs): ConnectionError: HTTPSConnectionPool(host='careers-marathonfund.icims.com', port | 0 |
+| TCW | icims | ⚠️ failing (63 runs): ConnectionError: HTTPSConnectionPool(host='careers-tcw.icims.com', port=443): Ma | 0 |
+| Barings | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| PGIM | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Guggenheim | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| First Eagle | workday | ⚠️ failing (133 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Voya | workday | ⚠️ failing (141 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
 
 ## Check by hand (no public feed)
 
