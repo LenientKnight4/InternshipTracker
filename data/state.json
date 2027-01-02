@@ -235,6 +235,26 @@
    "source": "Roth Capital",
    "why": "no class year listed; check eligibility"
   },
+  "tal:Jefferies:1959": {
+   "ok": false,
+   "source": "Jefferies",
+   "why": "summer 2027, no sign sophomores can apply"
+  },
+  "tal:Jefferies:1961": {
+   "ok": false,
+   "source": "Jefferies",
+   "why": "summer 2027, no sign sophomores can apply"
+  },
+  "tal:Jefferies:1991": {
+   "ok": false,
+   "source": "Jefferies",
+   "why": "summer 2027, no sign sophomores can apply"
+  },
+  "tal:Jefferies:2066": {
+   "ok": false,
+   "source": "Jefferies",
+   "why": "summer 2027, no sign sophomores can apply"
+  },
   "tal:Nomura:1590": {
    "ok": false,
    "source": "Nomura",
@@ -1253,7 +1273,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Houston, TX, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "low",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Houston | Investment Banking, Classic | Summer Analyst",
@@ -1266,7 +1286,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Boston, MA, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "low",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Boston | FICC and Equities, Sales and Trading | Summer Analyst",
@@ -1279,7 +1299,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Boston, MA, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Boston | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
@@ -1292,7 +1312,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | New York | Asset & Wealth Management, Alternatives Client Strategies | Summer Analyst",
@@ -1305,7 +1325,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "West Palm Beach, FL, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "low",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | West Palm Beach | FICC and Equities, Sales and Trading | Summer Analyst",
@@ -1318,7 +1338,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Chicago, IL, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Chicago | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
@@ -1331,7 +1351,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Dallas, TX, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Dallas Metro Area | Asset & Wealth Management, Alternatives Investing | Summer Analyst",
@@ -1344,7 +1364,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Dallas, TX, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Dallas Metro Area | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
@@ -1370,7 +1390,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Dallas, TX, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Dallas Metro Area | Asset & Wealth Management, Business Enablement & Strategy | Summer Analyst",
@@ -1383,7 +1403,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Houston, TX, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Houston | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
@@ -1396,7 +1416,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | New York | Asset & Wealth Management, Business Enablement & Strategy | Summer Analyst",
@@ -1409,7 +1429,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "San Francisco, CA, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "low",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | San Francisco | FICC and Equities, Sales and Trading | Summer Analyst",
@@ -1422,7 +1442,7 @@
    "found": "2026-12-12T09:23:36+00:00",
    "location": "Albany, NY, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Albany | Asset & Wealth Management, Financial Planning | Summer Analyst",
@@ -1435,7 +1455,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Los Angeles, CA, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Los Angeles | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
@@ -1448,7 +1468,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Miami, FL, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Miami | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
@@ -1461,7 +1481,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Dallas, TX, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Dallas Metro Area | Asset & Wealth Management, Financial Planning | Summer Analyst",
@@ -1474,7 +1494,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Houston, TX, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "low",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Houston | FICC and Equities, Sales and Trading | Summer Analyst",
@@ -1487,7 +1507,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Houston, TX, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Houston | Asset & Wealth Management, Financial Planning | Summer Analyst",
@@ -1500,7 +1520,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | New York | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
@@ -1513,7 +1533,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Newport Beach, CA, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Newport Beach | Asset & Wealth Management, Financial Planning | Summer Analyst",
@@ -1526,7 +1546,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Philadelphia, PA, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Philadelphia | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
@@ -1539,7 +1559,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Atlanta, GA, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Atlanta | Asset & Wealth Management, Financial Planning | Summer Analyst",
@@ -1552,7 +1572,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "San Francisco, CA, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | San Francisco | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
@@ -1565,7 +1585,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Morristown, NJ, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Morristown | Asset & Wealth Management, Financial Planning | Summer Analyst",
@@ -1578,7 +1598,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Seattle, WA, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Seattle | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
@@ -1591,7 +1611,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Pittsburgh, PA, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Pittsburgh | Asset & Wealth Management, Financial Planning | Summer Analyst",
@@ -1604,7 +1624,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "San Francisco, CA, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "low",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | San Francisco | Investment Banking | Summer Analyst",
@@ -1617,7 +1637,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Washington, DC, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Washington D.C. | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
@@ -1630,7 +1650,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Detroit, MI, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Detroit | Asset & Wealth Management, Financial Planning | Summer Analyst",
@@ -1643,7 +1663,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Dallas, TX, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "low",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Dallas | Investment Banking, Classic | Summer Analyst",
@@ -1656,7 +1676,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "West Palm Beach, FL, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | West Palm Beach | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
@@ -1669,7 +1689,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Chicago, IL, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "low",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Chicago | Investment Banking, Classic | Summer Analyst",
@@ -1682,7 +1702,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | New York | Asset & Wealth Management, Public Markets & Investing | Summer Analyst",
@@ -1695,7 +1715,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | New York | Asset & Wealth Management, Quantitative Investing & Solutions | Summer Analyst",
@@ -1708,7 +1728,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Los Angeles, CA, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "low",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Los Angeles | Investment Banking | Summer Analyst",
@@ -1721,7 +1741,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Atlanta, GA, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Atlanta | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
@@ -1734,7 +1754,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "low",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | New York | FICC and Equities, Sales and Trading | Summer Analyst",
@@ -1747,7 +1767,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | New York | Investment Banking, Capital Solutions Group | Summer Analyst",
@@ -1760,7 +1780,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | New York | Asset & Wealth Management, Alternatives Investing | Summer Analyst",
@@ -1773,7 +1793,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | New York | Investment Banking, Capital Solutions Group, Emerging Markets LatAm | Summer Analyst",
@@ -1786,7 +1806,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | New York | Asset & Wealth Management, Client Solutions (Sales) | Summer Analyst",
@@ -1799,7 +1819,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "low",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | New York | Investment Banking, Classic | Summer Analyst",
@@ -1812,7 +1832,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | New York | Asset & Wealth Management, Portfolio Management | Summer Analyst",
@@ -1825,7 +1845,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Dallas, TX, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Dallas Metro Area | Asset & Wealth Management, Portfolio Management | Summer Analyst",
@@ -1838,7 +1858,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Dallas, TX, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Dallas Metro Area | Asset & Wealth Management, Public Markets & Investing | Summer Analyst",
@@ -1851,7 +1871,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "West Palm Beach, FL, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | West Palm Beach | Asset & Wealth Management, Public Markets & Investing | Summer Analyst",
@@ -1864,7 +1884,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Salt Lake City, UT, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Salt Lake City | Asset & Wealth Management, Public Markets & Investing | Summer Analyst",
@@ -1877,7 +1897,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Norwalk, CT, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Norwalk, United States | Asset & Wealth Management, Public Markets & Investing | Summer Analyst",
@@ -1890,7 +1910,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "West Palm Beach, FL, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | West Palm Beach | Asset & Wealth Management, Alternatives Investing | Summer Analyst",
@@ -1903,7 +1923,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | New York | Global Investment Research Division, Equity Research | Summer Analyst",
@@ -1916,7 +1936,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | New York | Global Investment Research Division, Macro Research | Summer Analyst",
@@ -1929,7 +1949,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Deerfield, IL, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Deerfield | Asset & Wealth Management, Financial Planning | Summer Analyst",
@@ -1942,7 +1962,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | New York | Asset & Wealth Management, Marketing | Summer Analyst",
@@ -1955,7 +1975,7 @@
    "found": "2026-12-08T07:33:37+00:00",
    "location": "Auckland, New Zealand",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "low",
    "source": "Goldman Sachs",
    "title": "2028 | APEJ | Auckland | Investment Banking  | Summer Analyst",
@@ -1968,7 +1988,7 @@
    "found": "2026-12-08T07:33:37+00:00",
    "location": "Perth, WA, Australia",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "low",
    "source": "Goldman Sachs",
    "title": "2028 | APEJ | Perth | Corporate Advisory  | Summer Analyst",
@@ -1981,7 +2001,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Boston, MA, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Boston | Asset & Wealth Management, Financial Planning | Summer Analyst",
@@ -1994,7 +2014,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "New York, NY, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | New York | Asset & Wealth Management, Financial Planning | Summer Analyst",
@@ -2007,7 +2027,7 @@
    "found": "2026-12-14T05:34:41+00:00",
    "location": "Salt Lake City, UT, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "high",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | Salt Lake City | Asset & Wealth Management, Alternatives Client Strategies | Summer Analyst",
@@ -2059,7 +2079,7 @@
    "found": "2027-01-01T12:35:22+00:00",
    "location": "New York, NY, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "low",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | New York City Area | Executive Office, Investor Relations | Summer Analyst",
@@ -2072,7 +2092,7 @@
    "found": "2027-01-01T12:35:22+00:00",
    "location": "New York, NY, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "low",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | New York City Area | Executive Office, Firmwide Strategy | Summer Analyst",
@@ -2085,7 +2105,7 @@
    "found": "2027-01-01T12:35:22+00:00",
    "location": "New York, NY, United States",
    "open": true,
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "priority": "low",
    "source": "Goldman Sachs",
    "title": "2028 | Americas | New York City Area | Executive Office, Goldman Sachs Global Institute | Summer Analyst",
@@ -4092,31 +4112,31 @@
   "AllianceBernstein": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "American Century": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "Antares": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 138,
+   "failures": 139,
    "seeded": true
   },
   "Apollo": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "Ares": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "Artisan Partners": {
@@ -4140,7 +4160,7 @@
   "BMO": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "BNY": {
@@ -4164,13 +4184,13 @@
   "Bain Capital": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "Baird": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "Bank of America": {
@@ -4182,43 +4202,43 @@
   "Barclays": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "Barings": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "BlackRock": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "Blackstone": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 136,
+   "failures": 137,
    "seeded": true
   },
   "Blackstone (campus)": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "Blue Owl": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 134,
+   "failures": 135,
    "seeded": true
   },
   "Brookfield": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 136,
+   "failures": 137,
    "seeded": true
   },
   "Canaccord Genuity": {
@@ -4230,25 +4250,25 @@
   "Capital Group": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "Carlyle": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "Cerberus": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "Citi": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "Citizens JMP": {
@@ -4259,20 +4279,20 @@
   },
   "Craig-Hallum": {
    "alerted": false,
-   "error": "",
-   "failures": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://craig-hallum.com/careers/",
+   "failures": 1,
    "seeded": true
   },
   "Deutsche Bank": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "Dodge & Cox": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 138,
+   "failures": 139,
    "seeded": true
   },
   "Evercore": {
@@ -4284,19 +4304,19 @@
   "Fidelity": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "First Eagle": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 133,
+   "failures": 134,
    "seeded": true
   },
   "Fortress": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 134,
+   "failures": 135,
    "seeded": true
   },
   "Franklin Templeton": {
@@ -4314,7 +4334,7 @@
   "Guggenheim": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "H.C. Wainwright": {
@@ -4332,7 +4352,7 @@
   "Hamilton Lane": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 138,
+   "failures": 139,
    "seeded": true
   },
   "Harris / Oakmark": {
@@ -4344,7 +4364,7 @@
   "Invesco": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "JPMorgan": {
@@ -4380,7 +4400,7 @@
   "Marathon Asset Management": {
    "alerted": true,
    "error": "ConnectionError: HTTPSConnectionPool(host='careers-marathonfund.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection",
-   "failures": 63,
+   "failures": 64,
    "seeded": true
   },
   "Millennium": {
@@ -4392,19 +4412,19 @@
   "Mizuho": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 114,
+   "failures": 115,
    "seeded": true
   },
   "Morgan Stanley": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 12,
+   "failures": 13,
    "seeded": true
   },
   "Morningstar": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 114,
+   "failures": 115,
    "seeded": true
   },
   "Needham": {
@@ -4416,7 +4436,7 @@
   "Neuberger Berman": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "Nomura": {
@@ -4428,19 +4448,19 @@
   "Northern Trust": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 114,
+   "failures": 115,
    "seeded": true
   },
   "Northland Capital Markets": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 132,
+   "failures": 133,
    "seeded": false
   },
   "Nuveen / TIAA": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "OHA (Oak Hill Advisors)": {
@@ -4452,7 +4472,7 @@
   "Oaktree": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 136,
+   "failures": 137,
    "seeded": true
   },
   "Oppenheimer": {
@@ -4464,19 +4484,19 @@
   "PGIM": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "PIMCO": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "Piper Sandler": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 132,
+   "failures": 133,
    "seeded": false
   },
   "Point72": {
@@ -4488,13 +4508,13 @@
   "RBC": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "Raymond James": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 114,
+   "failures": 115,
    "seeded": true
   },
   "Roth Capital": {
@@ -4512,37 +4532,37 @@
   "Sixth Street": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 134,
+   "failures": 135,
    "seeded": true
   },
   "State Street": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "Stifel / KBW": {
    "alerted": true,
    "error": "ConnectionError: HTTPSConnectionPool(host='careers-stifel.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host=",
-   "failures": 63,
+   "failures": 64,
    "seeded": true
   },
   "T. Rowe Price": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 136,
+   "failures": 137,
    "seeded": true
   },
   "TCW": {
    "alerted": true,
    "error": "ConnectionError: HTTPSConnectionPool(host='careers-tcw.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='ca",
-   "failures": 63,
+   "failures": 64,
    "seeded": true
   },
   "TD": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "TPG / Angelo Gordon": {
@@ -4554,31 +4574,31 @@
   "Truist": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 114,
+   "failures": 115,
    "seeded": true
   },
   "Vanguard": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "Voya": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "Wellington": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 141,
+   "failures": 142,
    "seeded": true
   },
   "Wells Fargo": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 96,
+   "failures": 97,
    "seeded": true
   },
   "William Blair": {
